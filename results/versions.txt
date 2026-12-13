@@ -1,0 +1,8 @@
+Python 3.11.8 (main, Feb 26 2024, 21:39:34) [GCC 11.2.0]
+numpy==1.26.4
+pandas==2.2.2
+scikit-learn==1.6.1
+matplotlib==3.9.0
+requests==2.31.0
+openpyxl==3.1.5
+joblib==1.6.0

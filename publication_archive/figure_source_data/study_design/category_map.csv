@@ -1,0 +1,15 @@
+target,short_name,observed,forecast,rare_in_forecast,early_n,early_events
+F01,Development,True,True,False,376,51
+F02,Transport,True,True,False,551,35
+F03,Utilities,True,True,True,665,12
+F04,Pollution,True,True,True,636,18
+F05,Biological use,True,True,True,648,17
+F06,Extraction,True,False,False,682,3
+F07,Physical fabric,True,True,True,608,13
+F08,Social uses,True,True,False,517,43
+F09,Human activities,True,True,False,592,33
+F10,Climate & weather,True,True,True,638,20
+F11,Sudden events,True,True,True,616,21
+F12,Invasive species,True,False,False,692,0
+F13,Management,True,True,False,179,47
+F14,Other (not exported),False,False,False,,

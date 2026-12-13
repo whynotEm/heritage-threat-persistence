@@ -1,0 +1,1365 @@
+target,eligible,events,reviewed,hits,recall,model,k
+F01,208,16,171,13,0.8125,Locked frequency,1
+F02,383,9,188,6,0.6666666666666666,Locked frequency,1
+F03,530,11,0,0,0.0,Locked frequency,1
+F04,524,1,0,0,0.0,Locked frequency,1
+F05,476,5,3,0,0.0,Locked frequency,1
+F07,498,5,0,0,0.0,Locked frequency,1
+F08,391,11,83,3,0.2727272727272727,Locked frequency,1
+F09,404,9,45,2,0.2222222222222222,Locked frequency,1
+F10,521,10,0,0,0.0,Locked frequency,1
+F11,503,8,11,0,0.0,Locked frequency,1
+F13,74,9,74,9,1.0,Locked frequency,1
+F01,208,16,208,16,1.0,Locked frequency,2
+F02,383,9,353,8,0.8888888888888888,Locked frequency,2
+F03,530,11,0,0,0.0,Locked frequency,2
+F04,524,1,3,0,0.0,Locked frequency,2
+F05,476,5,24,1,0.2,Locked frequency,2
+F07,498,5,0,0,0.0,Locked frequency,2
+F08,391,11,228,6,0.5454545454545454,Locked frequency,2
+F09,404,9,167,3,0.3333333333333333,Locked frequency,2
+F10,521,10,3,0,0.0,Locked frequency,2
+F11,503,8,90,3,0.375,Locked frequency,2
+F13,74,9,74,9,1.0,Locked frequency,2
+F01,208,16,208,16,1.0,Locked frequency,3
+F02,383,9,383,9,1.0,Locked frequency,3
+F03,530,11,8,0,0.0,Locked frequency,3
+F04,524,1,13,0,0.0,Locked frequency,3
+F05,476,5,96,3,0.6,Locked frequency,3
+F07,498,5,0,0,0.0,Locked frequency,3
+F08,391,11,368,9,0.8181818181818182,Locked frequency,3
+F09,404,9,309,8,0.8888888888888888,Locked frequency,3
+F10,521,10,45,1,0.1,Locked frequency,3
+F11,503,8,221,6,0.75,Locked frequency,3
+F13,74,9,74,9,1.0,Locked frequency,3
+F01,208,16,208,16,1.0,Locked frequency,5
+F02,383,9,383,9,1.0,Locked frequency,5
+F03,530,11,76,2,0.18181818181818182,Locked frequency,5
+F04,524,1,143,0,0.0,Locked frequency,5
+F05,476,5,370,4,0.8,Locked frequency,5
+F07,498,5,36,0,0.0,Locked frequency,5
+F08,391,11,391,11,1.0,Locked frequency,5
+F09,404,9,404,9,1.0,Locked frequency,5
+F10,521,10,278,4,0.4,Locked frequency,5
+F11,503,8,501,8,1.0,Locked frequency,5
+F13,74,9,74,9,1.0,Locked frequency,5
+F01,208,16,171,13,0.8125,Locked transition,1
+F02,383,9,160,5,0.5555555555555556,Locked transition,1
+F03,530,11,0,0,0.0,Locked transition,1
+F04,524,1,0,0,0.0,Locked transition,1
+F05,476,5,14,1,0.2,Locked transition,1
+F07,498,5,0,0,0.0,Locked transition,1
+F08,391,11,111,4,0.36363636363636365,Locked transition,1
+F09,404,9,45,2,0.2222222222222222,Locked transition,1
+F10,521,10,0,0,0.0,Locked transition,1
+F11,503,8,0,0,0.0,Locked transition,1
+F13,74,9,74,9,1.0,Locked transition,1
+F01,208,16,208,16,1.0,Locked transition,2
+F02,383,9,306,8,0.8888888888888888,Locked transition,2
+F03,530,11,0,0,0.0,Locked transition,2
+F04,524,1,4,0,0.0,Locked transition,2
+F05,476,5,75,2,0.4,Locked transition,2
+F07,498,5,0,0,0.0,Locked transition,2
+F08,391,11,275,8,0.7272727272727273,Locked transition,2
+F09,404,9,167,3,0.3333333333333333,Locked transition,2
+F10,521,10,28,1,0.1,Locked transition,2
+F11,503,8,13,0,0.0,Locked transition,2
+F13,74,9,74,9,1.0,Locked transition,2
+F01,208,16,208,16,1.0,Locked transition,3
+F02,383,9,360,8,0.8888888888888888,Locked transition,3
+F03,530,11,11,0,0.0,Locked transition,3
+F04,524,1,28,0,0.0,Locked transition,3
+F05,476,5,181,3,0.6,Locked transition,3
+F07,498,5,0,0,0.0,Locked transition,3
+F08,391,11,390,11,1.0,Locked transition,3
+F09,404,9,310,8,0.8888888888888888,Locked transition,3
+F10,521,10,99,1,0.1,Locked transition,3
+F11,503,8,64,4,0.5,Locked transition,3
+F13,74,9,74,9,1.0,Locked transition,3
+F01,208,16,208,16,1.0,Locked transition,5
+F02,383,9,383,9,1.0,Locked transition,5
+F03,530,11,95,2,0.18181818181818182,Locked transition,5
+F04,524,1,197,0,0.0,Locked transition,5
+F05,476,5,443,5,1.0,Locked transition,5
+F07,498,5,36,0,0.0,Locked transition,5
+F08,391,11,391,11,1.0,Locked transition,5
+F09,404,9,404,9,1.0,Locked transition,5
+F10,521,10,325,4,0.4,Locked transition,5
+F11,503,8,308,6,0.75,Locked transition,5
+F13,74,9,74,9,1.0,Locked transition,5
+F01,208,16,143,11,0.6875,Separate base,1
+F02,383,9,129,3,0.3333333333333333,Separate base,1
+F03,530,11,3,0,0.0,Separate base,1
+F04,524,1,20,0,0.0,Separate base,1
+F05,476,5,15,0,0.0,Separate base,1
+F07,498,5,4,0,0.0,Separate base,1
+F08,391,11,75,2,0.18181818181818182,Separate base,1
+F09,404,9,106,3,0.3333333333333333,Separate base,1
+F10,521,10,6,0,0.0,Separate base,1
+F11,503,8,8,0,0.0,Separate base,1
+F13,74,9,66,9,1.0,Separate base,1
+F01,208,16,195,14,0.875,Separate base,2
+F02,383,9,244,6,0.6666666666666666,Separate base,2
+F03,530,11,25,2,0.18181818181818182,Separate base,2
+F04,524,1,70,0,0.0,Separate base,2
+F05,476,5,58,0,0.0,Separate base,2
+F07,498,5,19,0,0.0,Separate base,2
+F08,391,11,200,5,0.45454545454545453,Separate base,2
+F09,404,9,218,6,0.6666666666666666,Separate base,2
+F10,521,10,17,0,0.0,Separate base,2
+F11,503,8,30,0,0.0,Separate base,2
+F13,74,9,74,9,1.0,Separate base,2
+F01,208,16,206,15,0.9375,Separate base,3
+F02,383,9,338,8,0.8888888888888888,Separate base,3
+F03,530,11,61,3,0.2727272727272727,Separate base,3
+F04,524,1,142,0,0.0,Separate base,3
+F05,476,5,109,0,0.0,Separate base,3
+F07,498,5,57,0,0.0,Separate base,3
+F08,391,11,283,11,1.0,Separate base,3
+F09,404,9,316,8,0.8888888888888888,Separate base,3
+F10,521,10,46,1,0.1,Separate base,3
+F11,503,8,93,0,0.0,Separate base,3
+F13,74,9,74,9,1.0,Separate base,3
+F01,208,16,208,16,1.0,Separate base,5
+F02,383,9,374,9,1.0,Separate base,5
+F03,530,11,219,6,0.5454545454545454,Separate base,5
+F04,524,1,310,1,1.0,Separate base,5
+F05,476,5,247,3,0.6,Separate base,5
+F07,498,5,184,1,0.2,Separate base,5
+F08,391,11,381,11,1.0,Separate base,5
+F09,404,9,395,9,1.0,Separate base,5
+F10,521,10,183,3,0.3,Separate base,5
+F11,503,8,289,6,0.75,Separate base,5
+F13,74,9,74,9,1.0,Separate base,5
+F01,208,16,172,13,0.8125,Shared base,1
+F02,383,9,157,4,0.4444444444444444,Shared base,1
+F03,530,11,0,0,0.0,Shared base,1
+F04,524,1,0,0,0.0,Shared base,1
+F05,476,5,5,0,0.0,Shared base,1
+F07,498,5,1,0,0.0,Shared base,1
+F08,391,11,93,2,0.18181818181818182,Shared base,1
+F09,404,9,58,3,0.3333333333333333,Shared base,1
+F10,521,10,0,0,0.0,Shared base,1
+F11,503,8,17,0,0.0,Shared base,1
+F13,74,9,72,9,1.0,Shared base,1
+F01,208,16,208,16,1.0,Shared base,2
+F02,383,9,336,8,0.8888888888888888,Shared base,2
+F03,530,11,0,0,0.0,Shared base,2
+F04,524,1,15,0,0.0,Shared base,2
+F05,476,5,28,1,0.2,Shared base,2
+F07,498,5,5,0,0.0,Shared base,2
+F08,391,11,233,6,0.5454545454545454,Shared base,2
+F09,404,9,167,4,0.4444444444444444,Shared base,2
+F10,521,10,3,0,0.0,Shared base,2
+F11,503,8,81,1,0.125,Shared base,2
+F13,74,9,74,9,1.0,Shared base,2
+F01,208,16,208,16,1.0,Shared base,3
+F02,383,9,382,9,1.0,Shared base,3
+F03,530,11,7,0,0.0,Shared base,3
+F04,524,1,29,0,0.0,Shared base,3
+F05,476,5,91,3,0.6,Shared base,3
+F07,498,5,16,0,0.0,Shared base,3
+F08,391,11,365,9,0.8181818181818182,Shared base,3
+F09,404,9,297,8,0.8888888888888888,Shared base,3
+F10,521,10,63,2,0.2,Shared base,3
+F11,503,8,193,5,0.625,Shared base,3
+F13,74,9,74,9,1.0,Shared base,3
+F01,208,16,208,16,1.0,Shared base,5
+F02,383,9,383,9,1.0,Shared base,5
+F03,530,11,98,4,0.36363636363636365,Shared base,5
+F04,524,1,157,1,1.0,Shared base,5
+F05,476,5,333,4,0.8,Shared base,5
+F07,498,5,75,1,0.2,Shared base,5
+F08,391,11,391,11,1.0,Shared base,5
+F09,404,9,404,9,1.0,Shared base,5
+F10,521,10,262,5,0.5,Shared base,5
+F11,503,8,479,8,1.0,Shared base,5
+F13,74,9,74,9,1.0,Shared base,5
+F01,208,16,151,11,0.6875,Separate history,1
+F02,383,9,126,4,0.4444444444444444,Separate history,1
+F03,530,11,5,0,0.0,Separate history,1
+F04,524,1,11,0,0.0,Separate history,1
+F05,476,5,19,0,0.0,Separate history,1
+F07,498,5,0,0,0.0,Separate history,1
+F08,391,11,75,2,0.18181818181818182,Separate history,1
+F09,404,9,105,5,0.5555555555555556,Separate history,1
+F10,521,10,10,0,0.0,Separate history,1
+F11,503,8,8,0,0.0,Separate history,1
+F13,74,9,65,9,1.0,Separate history,1
+F01,208,16,192,14,0.875,Separate history,2
+F02,383,9,240,8,0.8888888888888888,Separate history,2
+F03,530,11,29,1,0.09090909090909091,Separate history,2
+F04,524,1,45,0,0.0,Separate history,2
+F05,476,5,65,0,0.0,Separate history,2
+F07,498,5,3,0,0.0,Separate history,2
+F08,391,11,198,4,0.36363636363636365,Separate history,2
+F09,404,9,226,5,0.5555555555555556,Separate history,2
+F10,521,10,39,0,0.0,Separate history,2
+F11,503,8,39,0,0.0,Separate history,2
+F13,74,9,74,9,1.0,Separate history,2
+F01,208,16,204,14,0.875,Separate history,3
+F02,383,9,326,8,0.8888888888888888,Separate history,3
+F03,530,11,74,2,0.18181818181818182,Separate history,3
+F04,524,1,99,0,0.0,Separate history,3
+F05,476,5,100,0,0.0,Separate history,3
+F07,498,5,34,0,0.0,Separate history,3
+F08,391,11,286,11,1.0,Separate history,3
+F09,404,9,318,7,0.7777777777777778,Separate history,3
+F10,521,10,100,1,0.1,Separate history,3
+F11,503,8,110,0,0.0,Separate history,3
+F13,74,9,74,9,1.0,Separate history,3
+F01,208,16,208,16,1.0,Separate history,5
+F02,383,9,372,9,1.0,Separate history,5
+F03,530,11,222,8,0.7272727272727273,Separate history,5
+F04,524,1,254,1,1.0,Separate history,5
+F05,476,5,276,3,0.6,Separate history,5
+F07,498,5,149,0,0.0,Separate history,5
+F08,391,11,380,11,1.0,Separate history,5
+F09,404,9,392,9,1.0,Separate history,5
+F10,521,10,240,4,0.4,Separate history,5
+F11,503,8,297,5,0.625,Separate history,5
+F13,74,9,74,9,1.0,Separate history,5
+F01,208,16,167,13,0.8125,Shared history,1
+F02,383,9,160,5,0.5555555555555556,Shared history,1
+F03,530,11,1,0,0.0,Shared history,1
+F04,524,1,3,0,0.0,Shared history,1
+F05,476,5,9,0,0.0,Shared history,1
+F07,498,5,1,0,0.0,Shared history,1
+F08,391,11,91,2,0.18181818181818182,Shared history,1
+F09,404,9,54,3,0.3333333333333333,Shared history,1
+F10,521,10,0,0,0.0,Shared history,1
+F11,503,8,16,0,0.0,Shared history,1
+F13,74,9,73,9,1.0,Shared history,1
+F01,208,16,208,16,1.0,Shared history,2
+F02,383,9,333,8,0.8888888888888888,Shared history,2
+F03,530,11,2,0,0.0,Shared history,2
+F04,524,1,12,0,0.0,Shared history,2
+F05,476,5,43,1,0.2,Shared history,2
+F07,498,5,6,0,0.0,Shared history,2
+F08,391,11,224,6,0.5454545454545454,Shared history,2
+F09,404,9,167,4,0.4444444444444444,Shared history,2
+F10,521,10,1,0,0.0,Shared history,2
+F11,503,8,80,1,0.125,Shared history,2
+F13,74,9,74,9,1.0,Shared history,2
+F01,208,16,208,16,1.0,Shared history,3
+F02,383,9,378,9,1.0,Shared history,3
+F03,530,11,12,0,0.0,Shared history,3
+F04,524,1,27,0,0.0,Shared history,3
+F05,476,5,98,3,0.6,Shared history,3
+F07,498,5,14,0,0.0,Shared history,3
+F08,391,11,361,9,0.8181818181818182,Shared history,3
+F09,404,9,294,8,0.8888888888888888,Shared history,3
+F10,521,10,70,2,0.2,Shared history,3
+F11,503,8,189,5,0.625,Shared history,3
+F13,74,9,74,9,1.0,Shared history,3
+F01,208,16,208,16,1.0,Shared history,5
+F02,383,9,383,9,1.0,Shared history,5
+F03,530,11,94,4,0.36363636363636365,Shared history,5
+F04,524,1,156,1,1.0,Shared history,5
+F05,476,5,348,4,0.8,Shared history,5
+F07,498,5,58,0,0.0,Shared history,5
+F08,391,11,391,11,1.0,Shared history,5
+F09,404,9,404,9,1.0,Shared history,5
+F10,521,10,265,5,0.5,Shared history,5
+F11,503,8,483,8,1.0,Shared history,5
+F13,74,9,74,9,1.0,Shared history,5
+F01,208,16,161,13,0.8125,History + static,1
+F02,383,9,165,5,0.5555555555555556,History + static,1
+F03,530,11,1,0,0.0,History + static,1
+F04,524,1,3,0,0.0,History + static,1
+F05,476,5,8,0,0.0,History + static,1
+F07,498,5,1,0,0.0,History + static,1
+F08,391,11,88,2,0.18181818181818182,History + static,1
+F09,404,9,60,3,0.3333333333333333,History + static,1
+F10,521,10,0,0,0.0,History + static,1
+F11,503,8,15,0,0.0,History + static,1
+F13,74,9,73,9,1.0,History + static,1
+F01,208,16,208,16,1.0,History + static,2
+F02,383,9,319,7,0.7777777777777778,History + static,2
+F03,530,11,1,0,0.0,History + static,2
+F04,524,1,11,0,0.0,History + static,2
+F05,476,5,40,0,0.0,History + static,2
+F07,498,5,4,0,0.0,History + static,2
+F08,391,11,239,6,0.5454545454545454,History + static,2
+F09,404,9,171,4,0.4444444444444444,History + static,2
+F10,521,10,13,1,0.1,History + static,2
+F11,503,8,70,1,0.125,History + static,2
+F13,74,9,74,9,1.0,History + static,2
+F01,208,16,208,16,1.0,History + static,3
+F02,383,9,378,9,1.0,History + static,3
+F03,530,11,11,0,0.0,History + static,3
+F04,524,1,28,0,0.0,History + static,3
+F05,476,5,83,2,0.4,History + static,3
+F07,498,5,15,0,0.0,History + static,3
+F08,391,11,364,9,0.8181818181818182,History + static,3
+F09,404,9,304,8,0.8888888888888888,History + static,3
+F10,521,10,82,3,0.3,History + static,3
+F11,503,8,178,5,0.625,History + static,3
+F13,74,9,74,9,1.0,History + static,3
+F01,208,16,208,16,1.0,History + static,5
+F02,383,9,383,9,1.0,History + static,5
+F03,530,11,90,4,0.36363636363636365,History + static,5
+F04,524,1,158,1,1.0,History + static,5
+F05,476,5,350,5,1.0,History + static,5
+F07,498,5,56,0,0.0,History + static,5
+F08,391,11,391,11,1.0,History + static,5
+F09,404,9,404,9,1.0,History + static,5
+F10,521,10,282,5,0.5,History + static,5
+F11,503,8,468,8,1.0,History + static,5
+F13,74,9,74,9,1.0,History + static,5
+F01,208,16,166,13,0.8125,History + fixed,1
+F02,383,9,160,5,0.5555555555555556,History + fixed,1
+F03,530,11,1,0,0.0,History + fixed,1
+F04,524,1,3,0,0.0,History + fixed,1
+F05,476,5,9,0,0.0,History + fixed,1
+F07,498,5,1,0,0.0,History + fixed,1
+F08,391,11,91,2,0.18181818181818182,History + fixed,1
+F09,404,9,54,3,0.3333333333333333,History + fixed,1
+F10,521,10,0,0,0.0,History + fixed,1
+F11,503,8,16,0,0.0,History + fixed,1
+F13,74,9,74,9,1.0,History + fixed,1
+F01,208,16,208,16,1.0,History + fixed,2
+F02,383,9,333,8,0.8888888888888888,History + fixed,2
+F03,530,11,2,0,0.0,History + fixed,2
+F04,524,1,13,0,0.0,History + fixed,2
+F05,476,5,42,1,0.2,History + fixed,2
+F07,498,5,5,0,0.0,History + fixed,2
+F08,391,11,225,6,0.5454545454545454,History + fixed,2
+F09,404,9,166,4,0.4444444444444444,History + fixed,2
+F10,521,10,2,0,0.0,History + fixed,2
+F11,503,8,80,1,0.125,History + fixed,2
+F13,74,9,74,9,1.0,History + fixed,2
+F01,208,16,208,16,1.0,History + fixed,3
+F02,383,9,378,9,1.0,History + fixed,3
+F03,530,11,11,0,0.0,History + fixed,3
+F04,524,1,26,0,0.0,History + fixed,3
+F05,476,5,98,3,0.6,History + fixed,3
+F07,498,5,15,0,0.0,History + fixed,3
+F08,391,11,361,9,0.8181818181818182,History + fixed,3
+F09,404,9,294,8,0.8888888888888888,History + fixed,3
+F10,521,10,70,2,0.2,History + fixed,3
+F11,503,8,190,5,0.625,History + fixed,3
+F13,74,9,74,9,1.0,History + fixed,3
+F01,208,16,208,16,1.0,History + fixed,5
+F02,383,9,383,9,1.0,History + fixed,5
+F03,530,11,94,4,0.36363636363636365,History + fixed,5
+F04,524,1,156,1,1.0,History + fixed,5
+F05,476,5,348,4,0.8,History + fixed,5
+F07,498,5,58,0,0.0,History + fixed,5
+F08,391,11,391,11,1.0,History + fixed,5
+F09,404,9,404,9,1.0,History + fixed,5
+F10,521,10,265,5,0.5,History + fixed,5
+F11,503,8,483,8,1.0,History + fixed,5
+F13,74,9,74,9,1.0,History + fixed,5
+F01,208,16,166,13,0.8125,History + window,1
+F02,383,9,160,5,0.5555555555555556,History + window,1
+F03,530,11,1,0,0.0,History + window,1
+F04,524,1,3,0,0.0,History + window,1
+F05,476,5,9,0,0.0,History + window,1
+F07,498,5,1,0,0.0,History + window,1
+F08,391,11,86,2,0.18181818181818182,History + window,1
+F09,404,9,59,3,0.3333333333333333,History + window,1
+F10,521,10,0,0,0.0,History + window,1
+F11,503,8,16,0,0.0,History + window,1
+F13,74,9,74,9,1.0,History + window,1
+F01,208,16,208,16,1.0,History + window,2
+F02,383,9,333,8,0.8888888888888888,History + window,2
+F03,530,11,2,0,0.0,History + window,2
+F04,524,1,12,0,0.0,History + window,2
+F05,476,5,43,1,0.2,History + window,2
+F07,498,5,6,0,0.0,History + window,2
+F08,391,11,225,6,0.5454545454545454,History + window,2
+F09,404,9,167,4,0.4444444444444444,History + window,2
+F10,521,10,0,0,0.0,History + window,2
+F11,503,8,80,1,0.125,History + window,2
+F13,74,9,74,9,1.0,History + window,2
+F01,208,16,208,16,1.0,History + window,3
+F02,383,9,378,9,1.0,History + window,3
+F03,530,11,12,0,0.0,History + window,3
+F04,524,1,26,0,0.0,History + window,3
+F05,476,5,98,3,0.6,History + window,3
+F07,498,5,15,0,0.0,History + window,3
+F08,391,11,361,9,0.8181818181818182,History + window,3
+F09,404,9,293,8,0.8888888888888888,History + window,3
+F10,521,10,70,2,0.2,History + window,3
+F11,503,8,190,5,0.625,History + window,3
+F13,74,9,74,9,1.0,History + window,3
+F01,208,16,208,16,1.0,History + window,5
+F02,383,9,383,9,1.0,History + window,5
+F03,530,11,94,4,0.36363636363636365,History + window,5
+F04,524,1,157,1,1.0,History + window,5
+F05,476,5,349,4,0.8,History + window,5
+F07,498,5,57,0,0.0,History + window,5
+F08,391,11,391,11,1.0,History + window,5
+F09,404,9,404,9,1.0,History + window,5
+F10,521,10,265,5,0.5,History + window,5
+F11,503,8,482,8,1.0,History + window,5
+F13,74,9,74,9,1.0,History + window,5
+F01,208,16,166,13,0.8125,History + shrunk,1
+F02,383,9,160,5,0.5555555555555556,History + shrunk,1
+F03,530,11,1,0,0.0,History + shrunk,1
+F04,524,1,3,0,0.0,History + shrunk,1
+F05,476,5,9,0,0.0,History + shrunk,1
+F07,498,5,1,0,0.0,History + shrunk,1
+F08,391,11,87,2,0.18181818181818182,History + shrunk,1
+F09,404,9,58,3,0.3333333333333333,History + shrunk,1
+F10,521,10,0,0,0.0,History + shrunk,1
+F11,503,8,16,0,0.0,History + shrunk,1
+F13,74,9,74,9,1.0,History + shrunk,1
+F01,208,16,208,16,1.0,History + shrunk,2
+F02,383,9,333,8,0.8888888888888888,History + shrunk,2
+F03,530,11,2,0,0.0,History + shrunk,2
+F04,524,1,12,0,0.0,History + shrunk,2
+F05,476,5,42,1,0.2,History + shrunk,2
+F07,498,5,5,0,0.0,History + shrunk,2
+F08,391,11,226,6,0.5454545454545454,History + shrunk,2
+F09,404,9,167,4,0.4444444444444444,History + shrunk,2
+F10,521,10,1,0,0.0,History + shrunk,2
+F11,503,8,80,1,0.125,History + shrunk,2
+F13,74,9,74,9,1.0,History + shrunk,2
+F01,208,16,208,16,1.0,History + shrunk,3
+F02,383,9,378,9,1.0,History + shrunk,3
+F03,530,11,12,0,0.0,History + shrunk,3
+F04,524,1,26,0,0.0,History + shrunk,3
+F05,476,5,98,3,0.6,History + shrunk,3
+F07,498,5,15,0,0.0,History + shrunk,3
+F08,391,11,361,9,0.8181818181818182,History + shrunk,3
+F09,404,9,293,8,0.8888888888888888,History + shrunk,3
+F10,521,10,70,2,0.2,History + shrunk,3
+F11,503,8,190,5,0.625,History + shrunk,3
+F13,74,9,74,9,1.0,History + shrunk,3
+F01,208,16,208,16,1.0,History + shrunk,5
+F02,383,9,383,9,1.0,History + shrunk,5
+F03,530,11,94,4,0.36363636363636365,History + shrunk,5
+F04,524,1,157,1,1.0,History + shrunk,5
+F05,476,5,349,4,0.8,History + shrunk,5
+F07,498,5,57,0,0.0,History + shrunk,5
+F08,391,11,391,11,1.0,History + shrunk,5
+F09,404,9,404,9,1.0,History + shrunk,5
+F10,521,10,265,5,0.5,History + shrunk,5
+F11,503,8,482,8,1.0,History + shrunk,5
+F13,74,9,74,9,1.0,History + shrunk,5
+F01,208,16,171,13,0.8125,Historical frequency,1
+F02,383,9,188,6,0.6666666666666666,Historical frequency,1
+F03,530,11,0,0,0.0,Historical frequency,1
+F04,524,1,0,0,0.0,Historical frequency,1
+F05,476,5,13,1,0.2,Historical frequency,1
+F07,498,5,0,0,0.0,Historical frequency,1
+F08,391,11,83,3,0.2727272727272727,Historical frequency,1
+F09,404,9,45,2,0.2222222222222222,Historical frequency,1
+F10,521,10,0,0,0.0,Historical frequency,1
+F11,503,8,1,0,0.0,Historical frequency,1
+F13,74,9,74,9,1.0,Historical frequency,1
+F01,208,16,208,16,1.0,Historical frequency,2
+F02,383,9,353,8,0.8888888888888888,Historical frequency,2
+F03,530,11,1,0,0.0,Historical frequency,2
+F04,524,1,1,0,0.0,Historical frequency,2
+F05,476,5,73,3,0.6,Historical frequency,2
+F07,498,5,1,0,0.0,Historical frequency,2
+F08,391,11,228,6,0.5454545454545454,Historical frequency,2
+F09,404,9,167,3,0.3333333333333333,Historical frequency,2
+F10,521,10,3,0,0.0,Historical frequency,2
+F11,503,8,41,0,0.0,Historical frequency,2
+F13,74,9,74,9,1.0,Historical frequency,2
+F01,208,16,208,16,1.0,Historical frequency,3
+F02,383,9,383,9,1.0,Historical frequency,3
+F03,530,11,8,0,0.0,Historical frequency,3
+F04,524,1,9,0,0.0,Historical frequency,3
+F05,476,5,179,3,0.6,Historical frequency,3
+F07,498,5,4,0,0.0,Historical frequency,3
+F08,391,11,368,9,0.8181818181818182,Historical frequency,3
+F09,404,9,309,8,0.8888888888888888,Historical frequency,3
+F10,521,10,45,1,0.1,Historical frequency,3
+F11,503,8,138,6,0.75,Historical frequency,3
+F13,74,9,74,9,1.0,Historical frequency,3
+F01,208,16,208,16,1.0,Historical frequency,5
+F02,383,9,383,9,1.0,Historical frequency,5
+F03,530,11,75,3,0.2727272727272727,Historical frequency,5
+F04,524,1,109,0,0.0,Historical frequency,5
+F05,476,5,462,5,1.0,Historical frequency,5
+F07,498,5,71,0,0.0,Historical frequency,5
+F08,391,11,391,11,1.0,Historical frequency,5
+F09,404,9,404,9,1.0,Historical frequency,5
+F10,521,10,278,4,0.4,Historical frequency,5
+F11,503,8,409,7,0.875,Historical frequency,5
+F13,74,9,74,9,1.0,Historical frequency,5
+F01,208,16,171,13,0.8125,First-order transition,1
+F02,383,9,144,4,0.4444444444444444,First-order transition,1
+F03,530,11,0,0,0.0,First-order transition,1
+F04,524,1,0,0,0.0,First-order transition,1
+F05,476,5,13,1,0.2,First-order transition,1
+F07,498,5,0,0,0.0,First-order transition,1
+F08,391,11,127,4,0.36363636363636365,First-order transition,1
+F09,404,9,45,2,0.2222222222222222,First-order transition,1
+F10,521,10,1,0,0.0,First-order transition,1
+F11,503,8,0,0,0.0,First-order transition,1
+F13,74,9,74,9,1.0,First-order transition,1
+F01,208,16,208,16,1.0,First-order transition,2
+F02,383,9,248,8,0.8888888888888888,First-order transition,2
+F03,530,11,0,0,0.0,First-order transition,2
+F04,524,1,8,0,0.0,First-order transition,2
+F05,476,5,77,2,0.4,First-order transition,2
+F07,498,5,0,0,0.0,First-order transition,2
+F08,391,11,333,8,0.7272727272727273,First-order transition,2
+F09,404,9,167,3,0.3333333333333333,First-order transition,2
+F10,521,10,28,1,0.1,First-order transition,2
+F11,503,8,7,0,0.0,First-order transition,2
+F13,74,9,74,9,1.0,First-order transition,2
+F01,208,16,208,16,1.0,First-order transition,3
+F02,383,9,360,8,0.8888888888888888,First-order transition,3
+F03,530,11,15,1,0.09090909090909091,First-order transition,3
+F04,524,1,29,0,0.0,First-order transition,3
+F05,476,5,186,3,0.6,First-order transition,3
+F07,498,5,0,0,0.0,First-order transition,3
+F08,391,11,389,11,1.0,First-order transition,3
+F09,404,9,311,8,0.8888888888888888,First-order transition,3
+F10,521,10,98,1,0.1,First-order transition,3
+F11,503,8,55,1,0.125,First-order transition,3
+F13,74,9,74,9,1.0,First-order transition,3
+F01,208,16,208,16,1.0,First-order transition,5
+F02,383,9,383,9,1.0,First-order transition,5
+F03,530,11,171,6,0.5454545454545454,First-order transition,5
+F04,524,1,177,0,0.0,First-order transition,5
+F05,476,5,448,5,1.0,First-order transition,5
+F07,498,5,37,0,0.0,First-order transition,5
+F08,391,11,391,11,1.0,First-order transition,5
+F09,404,9,404,9,1.0,First-order transition,5
+F10,521,10,286,4,0.4,First-order transition,5
+F11,503,8,285,6,0.75,First-order transition,5
+F13,74,9,74,9,1.0,First-order transition,5
+F01,208,16,141,11,0.6875,Logistic,1
+F02,383,9,131,3,0.3333333333333333,Logistic,1
+F03,530,11,2,0,0.0,Logistic,1
+F04,524,1,33,0,0.0,Logistic,1
+F05,476,5,15,0,0.0,Logistic,1
+F07,498,5,4,0,0.0,Logistic,1
+F08,391,11,70,2,0.18181818181818182,Logistic,1
+F09,404,9,102,3,0.3333333333333333,Logistic,1
+F10,521,10,5,0,0.0,Logistic,1
+F11,503,8,6,0,0.0,Logistic,1
+F13,74,9,66,9,1.0,Logistic,1
+F01,208,16,195,14,0.875,Logistic,2
+F02,383,9,244,6,0.6666666666666666,Logistic,2
+F03,530,11,23,1,0.09090909090909091,Logistic,2
+F04,524,1,81,0,0.0,Logistic,2
+F05,476,5,54,0,0.0,Logistic,2
+F07,498,5,12,0,0.0,Logistic,2
+F08,391,11,195,5,0.45454545454545453,Logistic,2
+F09,404,9,224,6,0.6666666666666666,Logistic,2
+F10,521,10,15,0,0.0,Logistic,2
+F11,503,8,33,0,0.0,Logistic,2
+F13,74,9,74,9,1.0,Logistic,2
+F01,208,16,206,15,0.9375,Logistic,3
+F02,383,9,339,8,0.8888888888888888,Logistic,3
+F03,530,11,59,3,0.2727272727272727,Logistic,3
+F04,524,1,160,0,0.0,Logistic,3
+F05,476,5,102,0,0.0,Logistic,3
+F07,498,5,49,0,0.0,Logistic,3
+F08,391,11,275,10,0.9090909090909091,Logistic,3
+F09,404,9,321,8,0.8888888888888888,Logistic,3
+F10,521,10,44,1,0.1,Logistic,3
+F11,503,8,96,0,0.0,Logistic,3
+F13,74,9,74,9,1.0,Logistic,3
+F01,208,16,208,16,1.0,Logistic,5
+F02,383,9,372,9,1.0,Logistic,5
+F03,530,11,211,6,0.5454545454545454,Logistic,5
+F04,524,1,338,1,1.0,Logistic,5
+F05,476,5,239,3,0.6,Logistic,5
+F07,498,5,171,1,0.2,Logistic,5
+F08,391,11,379,11,1.0,Logistic,5
+F09,404,9,397,9,1.0,Logistic,5
+F10,521,10,177,3,0.3,Logistic,5
+F11,503,8,298,7,0.875,Logistic,5
+F13,74,9,74,9,1.0,Logistic,5
+F01,208,16,127,8,0.5,Random Forest,1
+F02,383,9,129,4,0.4444444444444444,Random Forest,1
+F03,530,11,7,1,0.09090909090909091,Random Forest,1
+F04,524,1,6,0,0.0,Random Forest,1
+F05,476,5,30,0,0.0,Random Forest,1
+F07,498,5,9,0,0.0,Random Forest,1
+F08,391,11,76,1,0.09090909090909091,Random Forest,1
+F09,404,9,58,3,0.3333333333333333,Random Forest,1
+F10,521,10,19,0,0.0,Random Forest,1
+F11,503,8,48,0,0.0,Random Forest,1
+F13,74,9,66,9,1.0,Random Forest,1
+F01,208,16,180,15,0.9375,Random Forest,2
+F02,383,9,237,6,0.6666666666666666,Random Forest,2
+F03,530,11,27,2,0.18181818181818182,Random Forest,2
+F04,524,1,13,0,0.0,Random Forest,2
+F05,476,5,92,2,0.4,Random Forest,2
+F07,498,5,23,0,0.0,Random Forest,2
+F08,391,11,129,6,0.5454545454545454,Random Forest,2
+F09,404,9,150,5,0.5555555555555556,Random Forest,2
+F10,521,10,73,1,0.1,Random Forest,2
+F11,503,8,152,3,0.375,Random Forest,2
+F13,74,9,74,9,1.0,Random Forest,2
+F01,208,16,201,16,1.0,Random Forest,3
+F02,383,9,306,8,0.8888888888888888,Random Forest,3
+F03,530,11,62,3,0.2727272727272727,Random Forest,3
+F04,524,1,31,0,0.0,Random Forest,3
+F05,476,5,200,3,0.6,Random Forest,3
+F07,498,5,55,0,0.0,Random Forest,3
+F08,391,11,193,7,0.6363636363636364,Random Forest,3
+F09,404,9,223,8,0.8888888888888888,Random Forest,3
+F10,521,10,119,2,0.2,Random Forest,3
+F11,503,8,261,7,0.875,Random Forest,3
+F13,74,9,74,9,1.0,Random Forest,3
+F01,208,16,208,16,1.0,Random Forest,5
+F02,383,9,363,9,1.0,Random Forest,5
+F03,530,11,151,5,0.45454545454545453,Random Forest,5
+F04,524,1,142,0,0.0,Random Forest,5
+F05,476,5,345,4,0.8,Random Forest,5
+F07,498,5,186,3,0.6,Random Forest,5
+F08,391,11,305,10,0.9090909090909091,Random Forest,5
+F09,404,9,323,9,1.0,Random Forest,5
+F10,521,10,335,7,0.7,Random Forest,5
+F11,503,8,432,8,1.0,Random Forest,5
+F13,74,9,74,9,1.0,Random Forest,5
+F01,208,16,94,6,0.375,XGBoost,1
+F02,383,9,158,4,0.4444444444444444,XGBoost,1
+F03,530,11,9,2,0.18181818181818182,XGBoost,1
+F04,524,1,13,0,0.0,XGBoost,1
+F05,476,5,43,0,0.0,XGBoost,1
+F07,498,5,3,0,0.0,XGBoost,1
+F08,391,11,51,2,0.18181818181818182,XGBoost,1
+F09,404,9,40,2,0.2222222222222222,XGBoost,1
+F10,521,10,37,2,0.2,XGBoost,1
+F11,503,8,63,0,0.0,XGBoost,1
+F13,74,9,64,9,1.0,XGBoost,1
+F01,208,16,160,12,0.75,XGBoost,2
+F02,383,9,255,5,0.5555555555555556,XGBoost,2
+F03,530,11,28,3,0.2727272727272727,XGBoost,2
+F04,524,1,51,0,0.0,XGBoost,2
+F05,476,5,124,1,0.2,XGBoost,2
+F07,498,5,4,0,0.0,XGBoost,2
+F08,391,11,107,5,0.45454545454545453,XGBoost,2
+F09,404,9,123,5,0.5555555555555556,XGBoost,2
+F10,521,10,92,2,0.2,XGBoost,2
+F11,503,8,134,1,0.125,XGBoost,2
+F13,74,9,72,9,1.0,XGBoost,2
+F01,208,16,180,14,0.875,XGBoost,3
+F02,383,9,295,6,0.6666666666666666,XGBoost,3
+F03,530,11,86,3,0.2727272727272727,XGBoost,3
+F04,524,1,107,0,0.0,XGBoost,3
+F05,476,5,221,3,0.6,XGBoost,3
+F07,498,5,10,0,0.0,XGBoost,3
+F08,391,11,166,8,0.7272727272727273,XGBoost,3
+F09,404,9,205,6,0.6666666666666666,XGBoost,3
+F10,521,10,162,2,0.2,XGBoost,3
+F11,503,8,220,4,0.5,XGBoost,3
+F13,74,9,73,9,1.0,XGBoost,3
+F01,208,16,203,16,1.0,XGBoost,5
+F02,383,9,366,9,1.0,XGBoost,5
+F03,530,11,240,7,0.6363636363636364,XGBoost,5
+F04,524,1,246,0,0.0,XGBoost,5
+F05,476,5,375,4,0.8,XGBoost,5
+F07,498,5,69,0,0.0,XGBoost,5
+F08,391,11,272,9,0.8181818181818182,XGBoost,5
+F09,404,9,343,9,1.0,XGBoost,5
+F10,521,10,325,5,0.5,XGBoost,5
+F11,503,8,351,7,0.875,XGBoost,5
+F13,74,9,74,9,1.0,XGBoost,5
+F01,208,16,113,10,0.625,LightGBM,1
+F02,383,9,149,4,0.4444444444444444,LightGBM,1
+F03,530,11,4,2,0.18181818181818182,LightGBM,1
+F04,524,1,5,0,0.0,LightGBM,1
+F05,476,5,24,0,0.0,LightGBM,1
+F07,498,5,1,0,0.0,LightGBM,1
+F08,391,11,68,1,0.09090909090909091,LightGBM,1
+F09,404,9,52,4,0.4444444444444444,LightGBM,1
+F10,521,10,25,1,0.1,LightGBM,1
+F11,503,8,68,0,0.0,LightGBM,1
+F13,74,9,66,9,1.0,LightGBM,1
+F01,208,16,174,15,0.9375,LightGBM,2
+F02,383,9,256,6,0.6666666666666666,LightGBM,2
+F03,530,11,15,3,0.2727272727272727,LightGBM,2
+F04,524,1,16,0,0.0,LightGBM,2
+F05,476,5,100,2,0.4,LightGBM,2
+F07,498,5,8,0,0.0,LightGBM,2
+F08,391,11,142,5,0.45454545454545453,LightGBM,2
+F09,404,9,137,5,0.5555555555555556,LightGBM,2
+F10,521,10,70,2,0.2,LightGBM,2
+F11,503,8,159,2,0.25,LightGBM,2
+F13,74,9,73,9,1.0,LightGBM,2
+F01,208,16,199,16,1.0,LightGBM,3
+F02,383,9,312,6,0.6666666666666666,LightGBM,3
+F03,530,11,39,4,0.36363636363636365,LightGBM,3
+F04,524,1,39,0,0.0,LightGBM,3
+F05,476,5,223,3,0.6,LightGBM,3
+F07,498,5,12,0,0.0,LightGBM,3
+F08,391,11,204,8,0.7272727272727273,LightGBM,3
+F09,404,9,220,7,0.7777777777777778,LightGBM,3
+F10,521,10,149,3,0.3,LightGBM,3
+F11,503,8,254,7,0.875,LightGBM,3
+F13,74,9,74,9,1.0,LightGBM,3
+F01,208,16,208,16,1.0,LightGBM,5
+F02,383,9,379,9,1.0,LightGBM,5
+F03,530,11,139,6,0.5454545454545454,LightGBM,5
+F04,524,1,158,0,0.0,LightGBM,5
+F05,476,5,375,4,0.8,LightGBM,5
+F07,498,5,100,1,0.2,LightGBM,5
+F08,391,11,347,10,0.9090909090909091,LightGBM,5
+F09,404,9,353,9,1.0,LightGBM,5
+F10,521,10,338,8,0.8,LightGBM,5
+F11,503,8,393,7,0.875,LightGBM,5
+F13,74,9,74,9,1.0,LightGBM,5
+F01,208,16,127,10,0.625,CatBoost,1
+F02,383,9,172,5,0.5555555555555556,CatBoost,1
+F03,530,11,0,0,0.0,CatBoost,1
+F04,524,1,3,0,0.0,CatBoost,1
+F05,476,5,34,0,0.0,CatBoost,1
+F07,498,5,4,0,0.0,CatBoost,1
+F08,391,11,82,2,0.18181818181818182,CatBoost,1
+F09,404,9,50,2,0.2222222222222222,CatBoost,1
+F10,521,10,19,0,0.0,CatBoost,1
+F11,503,8,18,1,0.125,CatBoost,1
+F13,74,9,66,9,1.0,CatBoost,1
+F01,208,16,182,15,0.9375,CatBoost,2
+F02,383,9,322,8,0.8888888888888888,CatBoost,2
+F03,530,11,1,0,0.0,CatBoost,2
+F04,524,1,19,0,0.0,CatBoost,2
+F05,476,5,85,1,0.2,CatBoost,2
+F07,498,5,7,0,0.0,CatBoost,2
+F08,391,11,149,6,0.5454545454545454,CatBoost,2
+F09,404,9,186,6,0.6666666666666666,CatBoost,2
+F10,521,10,67,2,0.2,CatBoost,2
+F11,503,8,58,1,0.125,CatBoost,2
+F13,74,9,74,9,1.0,CatBoost,2
+F01,208,16,200,15,0.9375,CatBoost,3
+F02,383,9,364,9,1.0,CatBoost,3
+F03,530,11,27,2,0.18181818181818182,CatBoost,3
+F04,524,1,49,0,0.0,CatBoost,3
+F05,476,5,142,1,0.2,CatBoost,3
+F07,498,5,28,0,0.0,CatBoost,3
+F08,391,11,288,9,0.8181818181818182,CatBoost,3
+F09,404,9,295,9,1.0,CatBoost,3
+F10,521,10,150,2,0.2,CatBoost,3
+F11,503,8,108,4,0.5,CatBoost,3
+F13,74,9,74,9,1.0,CatBoost,3
+F01,208,16,208,16,1.0,CatBoost,5
+F02,383,9,383,9,1.0,CatBoost,5
+F03,530,11,149,6,0.5454545454545454,CatBoost,5
+F04,524,1,183,0,0.0,CatBoost,5
+F05,476,5,259,4,0.8,CatBoost,5
+F07,498,5,121,1,0.2,CatBoost,5
+F08,391,11,381,11,1.0,CatBoost,5
+F09,404,9,393,9,1.0,CatBoost,5
+F10,521,10,366,6,0.6,CatBoost,5
+F11,503,8,347,7,0.875,CatBoost,5
+F13,74,9,74,9,1.0,CatBoost,5
+F01,208,16,126,10,0.625,MLP,1
+F02,383,9,201,6,0.6666666666666666,MLP,1
+F03,530,11,0,0,0.0,MLP,1
+F04,524,1,4,0,0.0,MLP,1
+F05,476,5,19,0,0.0,MLP,1
+F07,498,5,3,0,0.0,MLP,1
+F08,391,11,59,1,0.09090909090909091,MLP,1
+F09,404,9,83,3,0.3333333333333333,MLP,1
+F10,521,10,4,0,0.0,MLP,1
+F11,503,8,10,0,0.0,MLP,1
+F13,74,9,66,9,1.0,MLP,1
+F01,208,16,184,16,1.0,MLP,2
+F02,383,9,326,8,0.8888888888888888,MLP,2
+F03,530,11,2,0,0.0,MLP,2
+F04,524,1,42,0,0.0,MLP,2
+F05,476,5,55,0,0.0,MLP,2
+F07,498,5,4,0,0.0,MLP,2
+F08,391,11,163,4,0.36363636363636365,MLP,2
+F09,404,9,227,7,0.7777777777777778,MLP,2
+F10,521,10,18,0,0.0,MLP,2
+F11,503,8,55,0,0.0,MLP,2
+F13,74,9,74,9,1.0,MLP,2
+F01,208,16,204,16,1.0,MLP,3
+F02,383,9,368,8,0.8888888888888888,MLP,3
+F03,530,11,8,0,0.0,MLP,3
+F04,524,1,125,0,0.0,MLP,3
+F05,476,5,97,1,0.2,MLP,3
+F07,498,5,25,0,0.0,MLP,3
+F08,391,11,307,11,1.0,MLP,3
+F09,404,9,316,8,0.8888888888888888,MLP,3
+F10,521,10,56,1,0.1,MLP,3
+F11,503,8,145,2,0.25,MLP,3
+F13,74,9,74,9,1.0,MLP,3
+F01,208,16,208,16,1.0,MLP,5
+F02,383,9,382,9,1.0,MLP,5
+F03,530,11,130,6,0.5454545454545454,MLP,5
+F04,524,1,321,1,1.0,MLP,5
+F05,476,5,195,4,0.8,MLP,5
+F07,498,5,104,0,0.0,MLP,5
+F08,391,11,390,11,1.0,MLP,5
+F09,404,9,398,9,1.0,MLP,5
+F10,521,10,283,4,0.4,MLP,5
+F11,503,8,379,7,0.875,MLP,5
+F13,74,9,74,9,1.0,MLP,5
+F01,208,16,127,10,0.625,Probit,1
+F02,383,9,121,3,0.3333333333333333,Probit,1
+F03,530,11,0,0,0.0,Probit,1
+F04,524,1,44,0,0.0,Probit,1
+F05,476,5,8,0,0.0,Probit,1
+F07,498,5,5,0,0.0,Probit,1
+F08,391,11,87,2,0.18181818181818182,Probit,1
+F09,404,9,106,4,0.4444444444444444,Probit,1
+F10,521,10,5,0,0.0,Probit,1
+F11,503,8,6,0,0.0,Probit,1
+F13,74,9,66,9,1.0,Probit,1
+F01,208,16,188,14,0.875,Probit,2
+F02,383,9,212,6,0.6666666666666666,Probit,2
+F03,530,11,18,1,0.09090909090909091,Probit,2
+F04,524,1,114,0,0.0,Probit,2
+F05,476,5,28,0,0.0,Probit,2
+F07,498,5,15,0,0.0,Probit,2
+F08,391,11,220,6,0.5454545454545454,Probit,2
+F09,404,9,226,6,0.6666666666666666,Probit,2
+F10,521,10,21,1,0.1,Probit,2
+F11,503,8,34,0,0.0,Probit,2
+F13,74,9,74,9,1.0,Probit,2
+F01,208,16,203,15,0.9375,Probit,3
+F02,383,9,319,8,0.8888888888888888,Probit,3
+F03,530,11,52,1,0.09090909090909091,Probit,3
+F04,524,1,202,0,0.0,Probit,3
+F05,476,5,55,0,0.0,Probit,3
+F07,498,5,26,0,0.0,Probit,3
+F08,391,11,298,10,0.9090909090909091,Probit,3
+F09,404,9,318,8,0.8888888888888888,Probit,3
+F10,521,10,66,1,0.1,Probit,3
+F11,503,8,112,2,0.25,Probit,3
+F13,74,9,74,9,1.0,Probit,3
+F01,208,16,208,16,1.0,Probit,5
+F02,383,9,374,9,1.0,Probit,5
+F03,530,11,234,7,0.6363636363636364,Probit,5
+F04,524,1,367,1,1.0,Probit,5
+F05,476,5,193,2,0.4,Probit,5
+F07,498,5,134,0,0.0,Probit,5
+F08,391,11,381,11,1.0,Probit,5
+F09,404,9,399,9,1.0,Probit,5
+F10,521,10,205,3,0.3,Probit,5
+F11,503,8,295,6,0.75,Probit,5
+F13,74,9,74,9,1.0,Probit,5
+F01,208,16,151,12,0.75,Classifier chain,1
+F02,383,9,150,3,0.3333333333333333,Classifier chain,1
+F03,530,11,1,0,0.0,Classifier chain,1
+F04,524,1,28,0,0.0,Classifier chain,1
+F05,476,5,17,0,0.0,Classifier chain,1
+F07,498,5,4,0,0.0,Classifier chain,1
+F08,391,11,54,1,0.09090909090909091,Classifier chain,1
+F09,404,9,93,4,0.4444444444444444,Classifier chain,1
+F10,521,10,3,0,0.0,Classifier chain,1
+F11,503,8,8,0,0.0,Classifier chain,1
+F13,74,9,66,9,1.0,Classifier chain,1
+F01,208,16,203,14,0.875,Classifier chain,2
+F02,383,9,253,6,0.6666666666666666,Classifier chain,2
+F03,530,11,23,2,0.18181818181818182,Classifier chain,2
+F04,524,1,71,0,0.0,Classifier chain,2
+F05,476,5,64,0,0.0,Classifier chain,2
+F07,498,5,19,0,0.0,Classifier chain,2
+F08,391,11,182,4,0.36363636363636365,Classifier chain,2
+F09,404,9,213,6,0.6666666666666666,Classifier chain,2
+F10,521,10,22,1,0.1,Classifier chain,2
+F11,503,8,26,0,0.0,Classifier chain,2
+F13,74,9,74,9,1.0,Classifier chain,2
+F01,208,16,206,15,0.9375,Classifier chain,3
+F02,383,9,347,8,0.8888888888888888,Classifier chain,3
+F03,530,11,60,3,0.2727272727272727,Classifier chain,3
+F04,524,1,154,0,0.0,Classifier chain,3
+F05,476,5,122,0,0.0,Classifier chain,3
+F07,498,5,52,0,0.0,Classifier chain,3
+F08,391,11,278,10,0.9090909090909091,Classifier chain,3
+F09,404,9,310,8,0.8888888888888888,Classifier chain,3
+F10,521,10,45,1,0.1,Classifier chain,3
+F11,503,8,77,0,0.0,Classifier chain,3
+F13,74,9,74,9,1.0,Classifier chain,3
+F01,208,16,208,16,1.0,Classifier chain,5
+F02,383,9,380,9,1.0,Classifier chain,5
+F03,530,11,233,6,0.5454545454545454,Classifier chain,5
+F04,524,1,313,1,1.0,Classifier chain,5
+F05,476,5,263,4,0.8,Classifier chain,5
+F07,498,5,179,1,0.2,Classifier chain,5
+F08,391,11,373,11,1.0,Classifier chain,5
+F09,404,9,379,9,1.0,Classifier chain,5
+F10,521,10,187,3,0.3,Classifier chain,5
+F11,503,8,275,6,0.75,Classifier chain,5
+F13,74,9,74,9,1.0,Classifier chain,5
+F01,208,16,170,13,0.8125,SVM,1
+F02,383,9,153,5,0.5555555555555556,SVM,1
+F03,530,11,0,0,0.0,SVM,1
+F04,524,1,3,0,0.0,SVM,1
+F05,476,5,21,1,0.2,SVM,1
+F07,498,5,0,0,0.0,SVM,1
+F08,391,11,110,4,0.36363636363636365,SVM,1
+F09,404,9,46,2,0.2222222222222222,SVM,1
+F10,521,10,0,0,0.0,SVM,1
+F11,503,8,6,0,0.0,SVM,1
+F13,74,9,66,9,1.0,SVM,1
+F01,208,16,207,16,1.0,SVM,2
+F02,383,9,316,7,0.7777777777777778,SVM,2
+F03,530,11,0,0,0.0,SVM,2
+F04,524,1,6,0,0.0,SVM,2
+F05,476,5,56,1,0.2,SVM,2
+F07,498,5,3,0,0.0,SVM,2
+F08,391,11,252,7,0.6363636363636364,SVM,2
+F09,404,9,167,3,0.3333333333333333,SVM,2
+F10,521,10,5,0,0.0,SVM,2
+F11,503,8,64,1,0.125,SVM,2
+F13,74,9,74,9,1.0,SVM,2
+F01,208,16,208,16,1.0,SVM,3
+F02,383,9,382,9,1.0,SVM,3
+F03,530,11,1,0,0.0,SVM,3
+F04,524,1,23,0,0.0,SVM,3
+F05,476,5,115,3,0.6,SVM,3
+F07,498,5,23,0,0.0,SVM,3
+F08,391,11,365,9,0.8181818181818182,SVM,3
+F09,404,9,310,8,0.8888888888888888,SVM,3
+F10,521,10,45,1,0.1,SVM,3
+F11,503,8,179,6,0.75,SVM,3
+F13,74,9,74,9,1.0,SVM,3
+F01,208,16,208,16,1.0,SVM,5
+F02,383,9,383,9,1.0,SVM,5
+F03,530,11,58,3,0.2727272727272727,SVM,5
+F04,524,1,229,1,1.0,SVM,5
+F05,476,5,383,4,0.8,SVM,5
+F07,498,5,125,1,0.2,SVM,5
+F08,391,11,391,11,1.0,SVM,5
+F09,404,9,404,9,1.0,SVM,5
+F10,521,10,189,2,0.2,SVM,5
+F11,503,8,420,7,0.875,SVM,5
+F13,74,9,74,9,1.0,SVM,5
+F01,208,16,116,8,0.5,Extra Trees,1
+F02,383,9,119,2,0.2222222222222222,Extra Trees,1
+F03,530,11,8,1,0.09090909090909091,Extra Trees,1
+F04,524,1,16,0,0.0,Extra Trees,1
+F05,476,5,33,1,0.2,Extra Trees,1
+F07,498,5,10,0,0.0,Extra Trees,1
+F08,391,11,102,4,0.36363636363636365,Extra Trees,1
+F09,404,9,73,1,0.1111111111111111,Extra Trees,1
+F10,521,10,11,0,0.0,Extra Trees,1
+F11,503,8,21,0,0.0,Extra Trees,1
+F13,74,9,66,9,1.0,Extra Trees,1
+F01,208,16,171,13,0.8125,Extra Trees,2
+F02,383,9,207,5,0.5555555555555556,Extra Trees,2
+F03,530,11,26,2,0.18181818181818182,Extra Trees,2
+F04,524,1,51,0,0.0,Extra Trees,2
+F05,476,5,102,3,0.6,Extra Trees,2
+F07,498,5,41,0,0.0,Extra Trees,2
+F08,391,11,177,6,0.5454545454545454,Extra Trees,2
+F09,404,9,175,5,0.5555555555555556,Extra Trees,2
+F10,521,10,54,0,0.0,Extra Trees,2
+F11,503,8,73,1,0.125,Extra Trees,2
+F13,74,9,73,9,1.0,Extra Trees,2
+F01,208,16,195,16,1.0,Extra Trees,3
+F02,383,9,279,7,0.7777777777777778,Extra Trees,3
+F03,530,11,61,3,0.2727272727272727,Extra Trees,3
+F04,524,1,123,1,1.0,Extra Trees,3
+F05,476,5,158,3,0.6,Extra Trees,3
+F07,498,5,74,0,0.0,Extra Trees,3
+F08,391,11,254,8,0.7272727272727273,Extra Trees,3
+F09,404,9,257,7,0.7777777777777778,Extra Trees,3
+F10,521,10,104,3,0.3,Extra Trees,3
+F11,503,8,146,3,0.375,Extra Trees,3
+F13,74,9,74,9,1.0,Extra Trees,3
+F01,208,16,208,16,1.0,Extra Trees,5
+F02,383,9,347,9,1.0,Extra Trees,5
+F03,530,11,171,7,0.6363636363636364,Extra Trees,5
+F04,524,1,291,1,1.0,Extra Trees,5
+F05,476,5,283,4,0.8,Extra Trees,5
+F07,498,5,190,0,0.0,Extra Trees,5
+F08,391,11,342,11,1.0,Extra Trees,5
+F09,404,9,346,9,1.0,Extra Trees,5
+F10,521,10,268,6,0.6,Extra Trees,5
+F11,503,8,344,6,0.75,Extra Trees,5
+F13,74,9,74,9,1.0,Extra Trees,5
+F01,208,16,144,11,0.6875,TabM,1
+F02,383,9,165,5,0.5555555555555556,TabM,1
+F03,530,11,0,0,0.0,TabM,1
+F04,524,1,4,0,0.0,TabM,1
+F05,476,5,22,0,0.0,TabM,1
+F07,498,5,0,0,0.0,TabM,1
+F08,391,11,113,3,0.2727272727272727,TabM,1
+F09,404,9,64,3,0.3333333333333333,TabM,1
+F10,521,10,0,0,0.0,TabM,1
+F11,503,8,2,0,0.0,TabM,1
+F13,74,9,61,9,1.0,TabM,1
+F01,208,16,199,16,1.0,TabM,2
+F02,383,9,273,6,0.6666666666666666,TabM,2
+F03,530,11,0,0,0.0,TabM,2
+F04,524,1,62,0,0.0,TabM,2
+F05,476,5,88,1,0.2,TabM,2
+F07,498,5,4,0,0.0,TabM,2
+F08,391,11,273,7,0.6363636363636364,TabM,2
+F09,404,9,163,4,0.4444444444444444,TabM,2
+F10,521,10,0,0,0.0,TabM,2
+F11,503,8,14,0,0.0,TabM,2
+F13,74,9,74,9,1.0,TabM,2
+F01,208,16,205,16,1.0,TabM,3
+F02,383,9,366,8,0.8888888888888888,TabM,3
+F03,530,11,1,0,0.0,TabM,3
+F04,524,1,150,0,0.0,TabM,3
+F05,476,5,194,2,0.4,TabM,3
+F07,498,5,26,0,0.0,TabM,3
+F08,391,11,366,11,1.0,TabM,3
+F09,404,9,248,6,0.6666666666666666,TabM,3
+F10,521,10,33,0,0.0,TabM,3
+F11,503,8,62,0,0.0,TabM,3
+F13,74,9,74,9,1.0,TabM,3
+F01,208,16,208,16,1.0,TabM,5
+F02,383,9,383,9,1.0,TabM,5
+F03,530,11,36,1,0.09090909090909091,TabM,5
+F04,524,1,405,1,1.0,TabM,5
+F05,476,5,379,4,0.8,TabM,5
+F07,498,5,160,2,0.4,TabM,5
+F08,391,11,391,11,1.0,TabM,5
+F09,404,9,351,7,0.7777777777777778,TabM,5
+F10,521,10,235,4,0.4,TabM,5
+F11,503,8,242,7,0.875,TabM,5
+F13,74,9,74,9,1.0,TabM,5
+F01,208,16,133,8,0.5,TabICLv2,1
+F02,383,9,62,1,0.1111111111111111,TabICLv2,1
+F03,530,11,0,0,0.0,TabICLv2,1
+F04,524,1,22,0,0.0,TabICLv2,1
+F05,476,5,28,0,0.0,TabICLv2,1
+F07,498,5,19,0,0.0,TabICLv2,1
+F08,391,11,150,7,0.6363636363636364,TabICLv2,1
+F09,404,9,63,2,0.2222222222222222,TabICLv2,1
+F10,521,10,10,0,0.0,TabICLv2,1
+F11,503,8,22,0,0.0,TabICLv2,1
+F13,74,9,66,9,1.0,TabICLv2,1
+F01,208,16,190,14,0.875,TabICLv2,2
+F02,383,9,152,4,0.4444444444444444,TabICLv2,2
+F03,530,11,0,0,0.0,TabICLv2,2
+F04,524,1,96,0,0.0,TabICLv2,2
+F05,476,5,54,0,0.0,TabICLv2,2
+F07,498,5,33,0,0.0,TabICLv2,2
+F08,391,11,285,7,0.6363636363636364,TabICLv2,2
+F09,404,9,151,4,0.4444444444444444,TabICLv2,2
+F10,521,10,40,1,0.1,TabICLv2,2
+F11,503,8,75,2,0.25,TabICLv2,2
+F13,74,9,74,9,1.0,TabICLv2,2
+F01,208,16,208,16,1.0,TabICLv2,3
+F02,383,9,254,6,0.6666666666666666,TabICLv2,3
+F03,530,11,1,0,0.0,TabICLv2,3
+F04,524,1,173,0,0.0,TabICLv2,3
+F05,476,5,67,1,0.2,TabICLv2,3
+F07,498,5,60,0,0.0,TabICLv2,3
+F08,391,11,360,11,1.0,TabICLv2,3
+F09,404,9,236,4,0.4444444444444444,TabICLv2,3
+F10,521,10,142,3,0.3,TabICLv2,3
+F11,503,8,150,3,0.375,TabICLv2,3
+F13,74,9,74,9,1.0,TabICLv2,3
+F01,208,16,208,16,1.0,TabICLv2,5
+F02,383,9,369,9,1.0,TabICLv2,5
+F03,530,11,41,1,0.09090909090909091,TabICLv2,5
+F04,524,1,330,1,1.0,TabICLv2,5
+F05,476,5,157,4,0.8,TabICLv2,5
+F07,498,5,203,1,0.2,TabICLv2,5
+F08,391,11,389,11,1.0,TabICLv2,5
+F09,404,9,383,9,1.0,TabICLv2,5
+F10,521,10,370,5,0.5,TabICLv2,5
+F11,503,8,340,8,1.0,TabICLv2,5
+F13,74,9,74,9,1.0,TabICLv2,5
+F01,208,16,172,12,0.75,FT-Transformer,1
+F02,383,9,63,2,0.2222222222222222,FT-Transformer,1
+F03,530,11,0,0,0.0,FT-Transformer,1
+F04,524,1,0,0,0.0,FT-Transformer,1
+F05,476,5,37,0,0.0,FT-Transformer,1
+F07,498,5,0,0,0.0,FT-Transformer,1
+F08,391,11,181,5,0.45454545454545453,FT-Transformer,1
+F09,404,9,45,2,0.2222222222222222,FT-Transformer,1
+F10,521,10,0,0,0.0,FT-Transformer,1
+F11,503,8,10,0,0.0,FT-Transformer,1
+F13,74,9,67,9,1.0,FT-Transformer,1
+F01,208,16,207,15,0.9375,FT-Transformer,2
+F02,383,9,216,5,0.5555555555555556,FT-Transformer,2
+F03,530,11,0,0,0.0,FT-Transformer,2
+F04,524,1,3,0,0.0,FT-Transformer,2
+F05,476,5,48,0,0.0,FT-Transformer,2
+F07,498,5,0,0,0.0,FT-Transformer,2
+F08,391,11,340,8,0.7272727272727273,FT-Transformer,2
+F09,404,9,167,4,0.4444444444444444,FT-Transformer,2
+F10,521,10,13,0,0.0,FT-Transformer,2
+F11,503,8,82,1,0.125,FT-Transformer,2
+F13,74,9,74,9,1.0,FT-Transformer,2
+F01,208,16,208,16,1.0,FT-Transformer,3
+F02,383,9,355,7,0.7777777777777778,FT-Transformer,3
+F03,530,11,1,0,0.0,FT-Transformer,3
+F04,524,1,13,0,0.0,FT-Transformer,3
+F05,476,5,85,1,0.2,FT-Transformer,3
+F07,498,5,7,0,0.0,FT-Transformer,3
+F08,391,11,391,11,1.0,FT-Transformer,3
+F09,404,9,299,8,0.8888888888888888,FT-Transformer,3
+F10,521,10,92,2,0.2,FT-Transformer,3
+F11,503,8,200,6,0.75,FT-Transformer,3
+F13,74,9,74,9,1.0,FT-Transformer,3
+F01,208,16,208,16,1.0,FT-Transformer,5
+F02,383,9,383,9,1.0,FT-Transformer,5
+F03,530,11,31,1,0.09090909090909091,FT-Transformer,5
+F04,524,1,143,0,0.0,FT-Transformer,5
+F05,476,5,253,3,0.6,FT-Transformer,5
+F07,498,5,81,0,0.0,FT-Transformer,5
+F08,391,11,391,11,1.0,FT-Transformer,5
+F09,404,9,404,9,1.0,FT-Transformer,5
+F10,521,10,400,4,0.4,FT-Transformer,5
+F11,503,8,496,8,1.0,FT-Transformer,5
+F13,74,9,74,9,1.0,FT-Transformer,5
+F01,208,16,103,7,0.4375,Random Forest | A+B,1
+F02,383,9,158,3,0.3333333333333333,Random Forest | A+B,1
+F03,530,11,5,1,0.09090909090909091,Random Forest | A+B,1
+F04,524,1,6,0,0.0,Random Forest | A+B,1
+F05,476,5,45,0,0.0,Random Forest | A+B,1
+F07,498,5,0,0,0.0,Random Forest | A+B,1
+F08,391,11,83,3,0.2727272727272727,Random Forest | A+B,1
+F09,404,9,68,3,0.3333333333333333,Random Forest | A+B,1
+F10,521,10,17,0,0.0,Random Forest | A+B,1
+F11,503,8,23,0,0.0,Random Forest | A+B,1
+F13,74,9,67,9,1.0,Random Forest | A+B,1
+F01,208,16,142,13,0.8125,Random Forest | A+B,2
+F02,383,9,253,6,0.6666666666666666,Random Forest | A+B,2
+F03,530,11,25,2,0.18181818181818182,Random Forest | A+B,2
+F04,524,1,11,0,0.0,Random Forest | A+B,2
+F05,476,5,121,2,0.4,Random Forest | A+B,2
+F07,498,5,10,0,0.0,Random Forest | A+B,2
+F08,391,11,158,6,0.5454545454545454,Random Forest | A+B,2
+F09,404,9,208,7,0.7777777777777778,Random Forest | A+B,2
+F10,521,10,52,1,0.1,Random Forest | A+B,2
+F11,503,8,96,1,0.125,Random Forest | A+B,2
+F13,74,9,74,9,1.0,Random Forest | A+B,2
+F01,208,16,179,15,0.9375,Random Forest | A+B,3
+F02,383,9,305,8,0.8888888888888888,Random Forest | A+B,3
+F03,530,11,70,5,0.45454545454545453,Random Forest | A+B,3
+F04,524,1,43,0,0.0,Random Forest | A+B,3
+F05,476,5,198,3,0.6,Random Forest | A+B,3
+F07,498,5,23,0,0.0,Random Forest | A+B,3
+F08,391,11,227,7,0.6363636363636364,Random Forest | A+B,3
+F09,404,9,300,9,1.0,Random Forest | A+B,3
+F10,521,10,113,2,0.2,Random Forest | A+B,3
+F11,503,8,193,6,0.75,Random Forest | A+B,3
+F13,74,9,74,9,1.0,Random Forest | A+B,3
+F01,208,16,208,16,1.0,Random Forest | A+B,5
+F02,383,9,369,9,1.0,Random Forest | A+B,5
+F03,530,11,171,6,0.5454545454545454,Random Forest | A+B,5
+F04,524,1,162,0,0.0,Random Forest | A+B,5
+F05,476,5,338,4,0.8,Random Forest | A+B,5
+F07,498,5,130,0,0.0,Random Forest | A+B,5
+F08,391,11,334,9,0.8181818181818182,Random Forest | A+B,5
+F09,404,9,388,9,1.0,Random Forest | A+B,5
+F10,521,10,293,5,0.5,Random Forest | A+B,5
+F11,503,8,397,8,1.0,Random Forest | A+B,5
+F13,74,9,74,9,1.0,Random Forest | A+B,5
+F01,208,16,140,11,0.6875,Random Forest | A+C,1
+F02,383,9,117,4,0.4444444444444444,Random Forest | A+C,1
+F03,530,11,4,2,0.18181818181818182,Random Forest | A+C,1
+F04,524,1,7,0,0.0,Random Forest | A+C,1
+F05,476,5,38,0,0.0,Random Forest | A+C,1
+F07,498,5,13,0,0.0,Random Forest | A+C,1
+F08,391,11,64,2,0.18181818181818182,Random Forest | A+C,1
+F09,404,9,95,4,0.4444444444444444,Random Forest | A+C,1
+F10,521,10,9,0,0.0,Random Forest | A+C,1
+F11,503,8,21,0,0.0,Random Forest | A+C,1
+F13,74,9,67,9,1.0,Random Forest | A+C,1
+F01,208,16,196,16,1.0,Random Forest | A+C,2
+F02,383,9,218,6,0.6666666666666666,Random Forest | A+C,2
+F03,530,11,12,2,0.18181818181818182,Random Forest | A+C,2
+F04,524,1,27,0,0.0,Random Forest | A+C,2
+F05,476,5,122,0,0.0,Random Forest | A+C,2
+F07,498,5,51,0,0.0,Random Forest | A+C,2
+F08,391,11,116,3,0.2727272727272727,Random Forest | A+C,2
+F09,404,9,192,7,0.7777777777777778,Random Forest | A+C,2
+F10,521,10,46,0,0.0,Random Forest | A+C,2
+F11,503,8,96,1,0.125,Random Forest | A+C,2
+F13,74,9,74,9,1.0,Random Forest | A+C,2
+F01,208,16,207,16,1.0,Random Forest | A+C,3
+F02,383,9,294,7,0.7777777777777778,Random Forest | A+C,3
+F03,530,11,38,3,0.2727272727272727,Random Forest | A+C,3
+F04,524,1,61,0,0.0,Random Forest | A+C,3
+F05,476,5,215,3,0.6,Random Forest | A+C,3
+F07,498,5,103,0,0.0,Random Forest | A+C,3
+F08,391,11,178,5,0.45454545454545453,Random Forest | A+C,3
+F09,404,9,272,8,0.8888888888888888,Random Forest | A+C,3
+F10,521,10,95,1,0.1,Random Forest | A+C,3
+F11,503,8,188,5,0.625,Random Forest | A+C,3
+F13,74,9,74,9,1.0,Random Forest | A+C,3
+F01,208,16,208,16,1.0,Random Forest | A+C,5
+F02,383,9,365,8,0.8888888888888888,Random Forest | A+C,5
+F03,530,11,145,4,0.36363636363636365,Random Forest | A+C,5
+F04,524,1,178,0,0.0,Random Forest | A+C,5
+F05,476,5,378,4,0.8,Random Forest | A+C,5
+F07,498,5,243,1,0.2,Random Forest | A+C,5
+F08,391,11,298,7,0.6363636363636364,Random Forest | A+C,5
+F09,404,9,338,9,1.0,Random Forest | A+C,5
+F10,521,10,275,8,0.8,Random Forest | A+C,5
+F11,503,8,362,8,1.0,Random Forest | A+C,5
+F13,74,9,74,9,1.0,Random Forest | A+C,5
+F01,208,16,137,11,0.6875,Random Forest | A+B+C,1
+F02,383,9,128,4,0.4444444444444444,Random Forest | A+B+C,1
+F03,530,11,2,0,0.0,Random Forest | A+B+C,1
+F04,524,1,5,0,0.0,Random Forest | A+B+C,1
+F05,476,5,26,0,0.0,Random Forest | A+B+C,1
+F07,498,5,12,0,0.0,Random Forest | A+B+C,1
+F08,391,11,70,3,0.2727272727272727,Random Forest | A+B+C,1
+F09,404,9,106,4,0.4444444444444444,Random Forest | A+B+C,1
+F10,521,10,11,0,0.0,Random Forest | A+B+C,1
+F11,503,8,11,0,0.0,Random Forest | A+B+C,1
+F13,74,9,67,9,1.0,Random Forest | A+B+C,1
+F01,208,16,176,14,0.875,Random Forest | A+B+C,2
+F02,383,9,256,6,0.6666666666666666,Random Forest | A+B+C,2
+F03,530,11,9,0,0.0,Random Forest | A+B+C,2
+F04,524,1,31,0,0.0,Random Forest | A+B+C,2
+F05,476,5,82,1,0.2,Random Forest | A+B+C,2
+F07,498,5,40,0,0.0,Random Forest | A+B+C,2
+F08,391,11,122,3,0.2727272727272727,Random Forest | A+B+C,2
+F09,404,9,233,7,0.7777777777777778,Random Forest | A+B+C,2
+F10,521,10,45,1,0.1,Random Forest | A+B+C,2
+F11,503,8,82,1,0.125,Random Forest | A+B+C,2
+F13,74,9,74,9,1.0,Random Forest | A+B+C,2
+F01,208,16,205,16,1.0,Random Forest | A+B+C,3
+F02,383,9,307,8,0.8888888888888888,Random Forest | A+B+C,3
+F03,530,11,42,4,0.36363636363636365,Random Forest | A+B+C,3
+F04,524,1,54,0,0.0,Random Forest | A+B+C,3
+F05,476,5,180,4,0.8,Random Forest | A+B+C,3
+F07,498,5,81,0,0.0,Random Forest | A+B+C,3
+F08,391,11,191,5,0.45454545454545453,Random Forest | A+B+C,3
+F09,404,9,316,9,1.0,Random Forest | A+B+C,3
+F10,521,10,98,1,0.1,Random Forest | A+B+C,3
+F11,503,8,177,5,0.625,Random Forest | A+B+C,3
+F13,74,9,74,9,1.0,Random Forest | A+B+C,3
+F01,208,16,208,16,1.0,Random Forest | A+B+C,5
+F02,383,9,372,9,1.0,Random Forest | A+B+C,5
+F03,530,11,136,5,0.45454545454545453,Random Forest | A+B+C,5
+F04,524,1,173,0,0.0,Random Forest | A+B+C,5
+F05,476,5,345,4,0.8,Random Forest | A+B+C,5
+F07,498,5,219,1,0.2,Random Forest | A+B+C,5
+F08,391,11,300,9,0.8181818181818182,Random Forest | A+B+C,5
+F09,404,9,375,9,1.0,Random Forest | A+B+C,5
+F10,521,10,286,6,0.6,Random Forest | A+B+C,5
+F11,503,8,376,8,1.0,Random Forest | A+B+C,5
+F13,74,9,74,9,1.0,Random Forest | A+B+C,5
+F01,208,16,131,9,0.5625,Random Forest | A+B+fixed,1
+F02,383,9,129,3,0.3333333333333333,Random Forest | A+B+fixed,1
+F03,530,11,2,0,0.0,Random Forest | A+B+fixed,1
+F04,524,1,5,0,0.0,Random Forest | A+B+fixed,1
+F05,476,5,28,0,0.0,Random Forest | A+B+fixed,1
+F07,498,5,11,0,0.0,Random Forest | A+B+fixed,1
+F08,391,11,84,2,0.18181818181818182,Random Forest | A+B+fixed,1
+F09,404,9,97,4,0.4444444444444444,Random Forest | A+B+fixed,1
+F10,521,10,12,0,0.0,Random Forest | A+B+fixed,1
+F11,503,8,9,0,0.0,Random Forest | A+B+fixed,1
+F13,74,9,67,9,1.0,Random Forest | A+B+fixed,1
+F01,208,16,175,14,0.875,Random Forest | A+B+fixed,2
+F02,383,9,254,6,0.6666666666666666,Random Forest | A+B+fixed,2
+F03,530,11,11,2,0.18181818181818182,Random Forest | A+B+fixed,2
+F04,524,1,21,0,0.0,Random Forest | A+B+fixed,2
+F05,476,5,77,2,0.4,Random Forest | A+B+fixed,2
+F07,498,5,46,0,0.0,Random Forest | A+B+fixed,2
+F08,391,11,124,4,0.36363636363636365,Random Forest | A+B+fixed,2
+F09,404,9,230,7,0.7777777777777778,Random Forest | A+B+fixed,2
+F10,521,10,44,1,0.1,Random Forest | A+B+fixed,2
+F11,503,8,94,1,0.125,Random Forest | A+B+fixed,2
+F13,74,9,74,9,1.0,Random Forest | A+B+fixed,2
+F01,208,16,202,16,1.0,Random Forest | A+B+fixed,3
+F02,383,9,294,8,0.8888888888888888,Random Forest | A+B+fixed,3
+F03,530,11,45,4,0.36363636363636365,Random Forest | A+B+fixed,3
+F04,524,1,49,0,0.0,Random Forest | A+B+fixed,3
+F05,476,5,175,4,0.8,Random Forest | A+B+fixed,3
+F07,498,5,96,1,0.2,Random Forest | A+B+fixed,3
+F08,391,11,194,6,0.5454545454545454,Random Forest | A+B+fixed,3
+F09,404,9,312,9,1.0,Random Forest | A+B+fixed,3
+F10,521,10,84,1,0.1,Random Forest | A+B+fixed,3
+F11,503,8,200,4,0.5,Random Forest | A+B+fixed,3
+F13,74,9,74,9,1.0,Random Forest | A+B+fixed,3
+F01,208,16,208,16,1.0,Random Forest | A+B+fixed,5
+F02,383,9,370,9,1.0,Random Forest | A+B+fixed,5
+F03,530,11,149,5,0.45454545454545453,Random Forest | A+B+fixed,5
+F04,524,1,150,0,0.0,Random Forest | A+B+fixed,5
+F05,476,5,349,4,0.8,Random Forest | A+B+fixed,5
+F07,498,5,224,2,0.4,Random Forest | A+B+fixed,5
+F08,391,11,306,9,0.8181818181818182,Random Forest | A+B+fixed,5
+F09,404,9,372,9,1.0,Random Forest | A+B+fixed,5
+F10,521,10,260,6,0.6,Random Forest | A+B+fixed,5
+F11,503,8,402,8,1.0,Random Forest | A+B+fixed,5
+F13,74,9,74,9,1.0,Random Forest | A+B+fixed,5
+F01,208,16,133,11,0.6875,Logistic | A+B+C,1
+F02,383,9,117,3,0.3333333333333333,Logistic | A+B+C,1
+F03,530,11,2,0,0.0,Logistic | A+B+C,1
+F04,524,1,35,0,0.0,Logistic | A+B+C,1
+F05,476,5,32,0,0.0,Logistic | A+B+C,1
+F07,498,5,3,0,0.0,Logistic | A+B+C,1
+F08,391,11,74,2,0.18181818181818182,Logistic | A+B+C,1
+F09,404,9,106,4,0.4444444444444444,Logistic | A+B+C,1
+F10,521,10,3,0,0.0,Logistic | A+B+C,1
+F11,503,8,4,0,0.0,Logistic | A+B+C,1
+F13,74,9,66,9,1.0,Logistic | A+B+C,1
+F01,208,16,174,14,0.875,Logistic | A+B+C,2
+F02,383,9,223,6,0.6666666666666666,Logistic | A+B+C,2
+F03,530,11,12,1,0.09090909090909091,Logistic | A+B+C,2
+F04,524,1,96,0,0.0,Logistic | A+B+C,2
+F05,476,5,94,1,0.2,Logistic | A+B+C,2
+F07,498,5,26,0,0.0,Logistic | A+B+C,2
+F08,391,11,232,5,0.45454545454545453,Logistic | A+B+C,2
+F09,404,9,191,5,0.5555555555555556,Logistic | A+B+C,2
+F10,521,10,13,0,0.0,Logistic | A+B+C,2
+F11,503,8,15,0,0.0,Logistic | A+B+C,2
+F13,74,9,74,9,1.0,Logistic | A+B+C,2
+F01,208,16,205,15,0.9375,Logistic | A+B+C,3
+F02,383,9,320,8,0.8888888888888888,Logistic | A+B+C,3
+F03,530,11,28,1,0.09090909090909091,Logistic | A+B+C,3
+F04,524,1,185,0,0.0,Logistic | A+B+C,3
+F05,476,5,161,1,0.2,Logistic | A+B+C,3
+F07,498,5,75,0,0.0,Logistic | A+B+C,3
+F08,391,11,300,10,0.9090909090909091,Logistic | A+B+C,3
+F09,404,9,285,7,0.7777777777777778,Logistic | A+B+C,3
+F10,521,10,36,1,0.1,Logistic | A+B+C,3
+F11,503,8,56,0,0.0,Logistic | A+B+C,3
+F13,74,9,74,9,1.0,Logistic | A+B+C,3
+F01,208,16,208,16,1.0,Logistic | A+B+C,5
+F02,383,9,364,9,1.0,Logistic | A+B+C,5
+F03,530,11,163,5,0.45454545454545453,Logistic | A+B+C,5
+F04,524,1,363,1,1.0,Logistic | A+B+C,5
+F05,476,5,333,5,1.0,Logistic | A+B+C,5
+F07,498,5,210,1,0.2,Logistic | A+B+C,5
+F08,391,11,374,11,1.0,Logistic | A+B+C,5
+F09,404,9,385,8,0.8888888888888888,Logistic | A+B+C,5
+F10,521,10,156,2,0.2,Logistic | A+B+C,5
+F11,503,8,234,7,0.875,Logistic | A+B+C,5
+F13,74,9,74,9,1.0,Logistic | A+B+C,5
+F01,208,16,82,4,0.25,XGBoost | A+B+C,1
+F02,383,9,170,4,0.4444444444444444,XGBoost | A+B+C,1
+F03,530,11,10,0,0.0,XGBoost | A+B+C,1
+F04,524,1,47,0,0.0,XGBoost | A+B+C,1
+F05,476,5,57,1,0.2,XGBoost | A+B+C,1
+F07,498,5,11,0,0.0,XGBoost | A+B+C,1
+F08,391,11,48,2,0.18181818181818182,XGBoost | A+B+C,1
+F09,404,9,59,4,0.4444444444444444,XGBoost | A+B+C,1
+F10,521,10,7,0,0.0,XGBoost | A+B+C,1
+F11,503,8,34,0,0.0,XGBoost | A+B+C,1
+F13,74,9,50,7,0.7777777777777778,XGBoost | A+B+C,1
+F01,208,16,151,12,0.75,XGBoost | A+B+C,2
+F02,383,9,277,7,0.7777777777777778,XGBoost | A+B+C,2
+F03,530,11,25,0,0.0,XGBoost | A+B+C,2
+F04,524,1,113,0,0.0,XGBoost | A+B+C,2
+F05,476,5,119,4,0.8,XGBoost | A+B+C,2
+F07,498,5,21,0,0.0,XGBoost | A+B+C,2
+F08,391,11,92,4,0.36363636363636365,XGBoost | A+B+C,2
+F09,404,9,176,6,0.6666666666666666,XGBoost | A+B+C,2
+F10,521,10,36,1,0.1,XGBoost | A+B+C,2
+F11,503,8,75,0,0.0,XGBoost | A+B+C,2
+F13,74,9,65,9,1.0,XGBoost | A+B+C,2
+F01,208,16,182,15,0.9375,XGBoost | A+B+C,3
+F02,383,9,319,7,0.7777777777777778,XGBoost | A+B+C,3
+F03,530,11,72,3,0.2727272727272727,XGBoost | A+B+C,3
+F04,524,1,185,0,0.0,XGBoost | A+B+C,3
+F05,476,5,192,4,0.8,XGBoost | A+B+C,3
+F07,498,5,51,0,0.0,XGBoost | A+B+C,3
+F08,391,11,167,5,0.45454545454545453,XGBoost | A+B+C,3
+F09,404,9,276,9,1.0,XGBoost | A+B+C,3
+F10,521,10,82,2,0.2,XGBoost | A+B+C,3
+F11,503,8,130,3,0.375,XGBoost | A+B+C,3
+F13,74,9,69,9,1.0,XGBoost | A+B+C,3
+F01,208,16,203,16,1.0,XGBoost | A+B+C,5
+F02,383,9,371,8,0.8888888888888888,XGBoost | A+B+C,5
+F03,530,11,198,5,0.45454545454545453,XGBoost | A+B+C,5
+F04,524,1,301,1,1.0,XGBoost | A+B+C,5
+F05,476,5,309,4,0.8,XGBoost | A+B+C,5
+F07,498,5,180,1,0.2,XGBoost | A+B+C,5
+F08,391,11,294,8,0.7272727272727273,XGBoost | A+B+C,5
+F09,404,9,354,9,1.0,XGBoost | A+B+C,5
+F10,521,10,310,5,0.5,XGBoost | A+B+C,5
+F11,503,8,270,5,0.625,XGBoost | A+B+C,5
+F13,74,9,74,9,1.0,XGBoost | A+B+C,5

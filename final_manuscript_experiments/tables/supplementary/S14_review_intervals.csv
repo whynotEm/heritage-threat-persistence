@@ -1,0 +1,33 @@
+method,reference,k,scope,events,recall_difference,low,high,draws
+Shared + shrinkage,Shared history,1,all,94,0,0,0,500
+Shared + shrinkage,Shared history,1,rare,40,0,0,0,500
+Shared + shrinkage,Historical frequency,1,all,94,-0.021276595745,-0.048436154716,-0.0026114588538,500
+Shared + shrinkage,Historical frequency,1,rare,40,-0.025,-0.086778577282,-0.00051812111033,500
+Shared + shrinkage,FT-Transformer,1,all,94,0.021276595745,-0.032825088538,0.082571594992,500
+Shared + shrinkage,FT-Transformer,1,rare,40,0,0,0,500
+Shared + shrinkage,Uniform review,1,all,94,0.21273218507,0.12951682227,0.30442807439,500
+Shared + shrinkage,Uniform review,1,rare,40,-0.13341269841,-0.14266170192,-0.12388276745,500
+Shared + shrinkage,Shared history,2,all,94,0,0,0,500
+Shared + shrinkage,Shared history,2,rare,40,0,0,0,500
+Shared + shrinkage,Historical frequency,2,all,94,0,-0.049963473957,0.052279927673,500
+Shared + shrinkage,Historical frequency,2,rare,40,-0.025,-0.11690531811,0.054312476876,500
+Shared + shrinkage,FT-Transformer,2,all,94,0.031914893617,-0.02603323592,0.089959592994,500
+Shared + shrinkage,FT-Transformer,2,rare,40,0.025,0.00051812111033,0.086778577282,500
+Shared + shrinkage,Uniform review,2,all,94,0.22333671057,0.13217924521,0.31471871004,500
+Shared + shrinkage,Uniform review,2,rare,40,-0.21682539682,-0.26548568754,-0.14613992193,500
+Shared + shrinkage,Shared history,3,all,94,0,0,0,500
+Shared + shrinkage,Shared history,3,rare,40,0,0,0,500
+Shared + shrinkage,Historical frequency,3,all,94,0,-0.030664282854,0.02993370558,500
+Shared + shrinkage,Historical frequency,3,rare,40,0,-0.071245317745,0.06953529422,500
+Shared + shrinkage,FT-Transformer,3,all,94,0.010638297872,-0.042212849407,0.067125512614,500
+Shared + shrinkage,FT-Transformer,3,rare,40,0.025,-0.088503308291,0.12618243636,500
+Shared + shrinkage,Uniform review,3,all,94,0.26585612969,0.16779351514,0.3603435626,500
+Shared + shrinkage,Uniform review,3,rare,40,-0.15023809524,-0.25236516467,-0.032137413908,500
+Shared + shrinkage,Shared history,5,all,94,0,0,0,500
+Shared + shrinkage,Shared history,5,rare,40,0,0,0,500
+Shared + shrinkage,Historical frequency,5,all,94,0.031914893617,-0.02798995656,0.10403539333,500
+Shared + shrinkage,Historical frequency,5,rare,40,0.075,-0.07276544544,0.22581578908,500
+Shared + shrinkage,FT-Transformer,5,all,94,0.063829787234,0.013633620555,0.13413652958,500
+Shared + shrinkage,FT-Transformer,5,rare,40,0.15,0.032177065481,0.28793972974,500
+Shared + shrinkage,Uniform review,5,all,94,0.17270347856,0.10057070462,0.24359049083,500
+Shared + shrinkage,Uniform review,5,rare,40,-0.11706349206,-0.2198401661,0.011269556962,500

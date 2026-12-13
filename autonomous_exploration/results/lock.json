@@ -1,0 +1,104 @@
+{
+  "selected": "History + shrunk",
+  "methods": [
+    "Locked frequency",
+    "Locked transition",
+    "Separate base",
+    "Shared base",
+    "Separate history",
+    "Shared history",
+    "History + static",
+    "History + fixed",
+    "History + window",
+    "History + shrunk"
+  ],
+  "controls": [
+    "Locked frequency",
+    "Locked transition",
+    "Separate base",
+    "Shared base",
+    "Separate history",
+    "Shared history",
+    "History + static",
+    "History + fixed",
+    "History + window",
+    "History + shrunk"
+  ],
+  "selection_pool": [
+    "Shared base",
+    "Shared history",
+    "History + shrunk",
+    "Pooled CatBoost",
+    "Recent weighted",
+    "Intercept update"
+  ],
+  "folds": [
+    2005,
+    2008,
+    2011
+  ],
+  "target_codes": [
+    "F01",
+    "F02",
+    "F03",
+    "F04",
+    "F05",
+    "F07",
+    "F08",
+    "F09",
+    "F10",
+    "F11",
+    "F13"
+  ],
+  "rare": [
+    "F03",
+    "F04",
+    "F05",
+    "F07",
+    "F10",
+    "F11"
+  ],
+  "rule": "unweighted mean of supported within-fold macro AP, within .002 choose lowest mean Brier, then highest minimum AP",
+  "evaluation": "exploratory 2017-2023 only, train index <=2013, observed outcomes <=2016",
+  "task_BC": [
+    "Locked frequency",
+    "Copy state",
+    "Separate history",
+    "Shared history",
+    "History + shrunk"
+  ],
+  "budgets": [
+    1,
+    2,
+    3,
+    5
+  ],
+  "ties": "ascending category ID",
+  "primary": "Task A macro AP",
+  "contrasts": [
+    "Historical frequency",
+    "First-order transition",
+    "Random Forest",
+    "FT-Transformer",
+    "Random Forest | A+B+C",
+    "Separate history",
+    "Shared base",
+    "Shared history",
+    "Locked frequency"
+  ],
+  "parameters": {
+    "seed": 42,
+    "C": 0.1,
+    "category_min_events_from_original": 10,
+    "recent_half_life": 6,
+    "local_half_life": 5,
+    "window": 12,
+    "transition_strength": 20,
+    "shrink_strength": 40,
+    "calibration_years": 4,
+    "draws": 500,
+    "cat_depth": 4,
+    "cat_iterations": 120,
+    "cat_lr": 0.05
+  }
+}

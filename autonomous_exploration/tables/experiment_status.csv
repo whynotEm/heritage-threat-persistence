@@ -1,0 +1,89 @@
+model,origin,status,reason,stage
+Locked frequency,2005,OK,NA,rolling development
+Locked transition,2005,OK,NA,rolling development
+Separate base,2005,OK,NA,rolling development
+Shared base,2005,OK,NA,rolling development
+Separate history,2005,OK,NA,rolling development
+Shared history,2005,OK,NA,rolling development
+History + static,2005,OK,NA,rolling development
+History + fixed,2005,OK,NA,rolling development
+History + window,2005,OK,NA,rolling development
+History + shrunk,2005,OK,NA,rolling development
+Pooled CatBoost,2005,OK,NA,rolling development
+Recent weighted,2005,OK,NA,rolling development
+Intercept update,2005,OK,NA,rolling development
+Locked frequency,2008,OK,NA,rolling development
+Locked transition,2008,OK,NA,rolling development
+Separate base,2008,OK,NA,rolling development
+Shared base,2008,OK,NA,rolling development
+Separate history,2008,OK,NA,rolling development
+Shared history,2008,OK,NA,rolling development
+History + static,2008,OK,NA,rolling development
+History + fixed,2008,OK,NA,rolling development
+History + window,2008,OK,NA,rolling development
+History + shrunk,2008,OK,NA,rolling development
+Pooled CatBoost,2008,OK,NA,rolling development
+Recent weighted,2008,OK,NA,rolling development
+Intercept update,2008,OK,NA,rolling development
+Locked frequency,2011,OK,NA,rolling development
+Locked transition,2011,OK,NA,rolling development
+Separate base,2011,OK,NA,rolling development
+Shared base,2011,OK,NA,rolling development
+Separate history,2011,OK,NA,rolling development
+Shared history,2011,OK,NA,rolling development
+History + static,2011,OK,NA,rolling development
+History + fixed,2011,OK,NA,rolling development
+History + window,2011,OK,NA,rolling development
+History + shrunk,2011,OK,NA,rolling development
+Pooled CatBoost,2011,OK,NA,rolling development
+Recent weighted,2011,OK,NA,rolling development
+Intercept update,2011,OK,NA,rolling development
+Historical frequency,NA,OK,Reused and re-scored at the original risk set,archived predictions
+First-order transition,NA,OK,Reused and re-scored at the original risk set,archived predictions
+Logistic,NA,OK,Reused and re-scored at the original risk set,archived predictions
+Random Forest,NA,OK,Reused and re-scored at the original risk set,archived predictions
+XGBoost,NA,OK,Reused and re-scored at the original risk set,archived predictions
+LightGBM,NA,OK,Reused and re-scored at the original risk set,archived predictions
+CatBoost,NA,OK,Reused and re-scored at the original risk set,archived predictions
+MLP,NA,OK,Reused and re-scored at the original risk set,archived predictions
+Probit,NA,OK,Reused and re-scored at the original risk set,archived predictions
+Classifier chain,NA,OK,Reused and re-scored at the original risk set,archived predictions
+SVM,NA,OK,Reused and re-scored at the original risk set,archived predictions
+Extra Trees,NA,OK,Reused and re-scored at the original risk set,archived predictions
+TabM,NA,OK,Reused and re-scored at the original risk set,archived predictions
+TabICLv2,NA,OK,Reused and re-scored at the original risk set,archived predictions
+FT-Transformer,NA,OK,Reused and re-scored at the original risk set,archived predictions
+Random Forest | A+B,NA,OK,Reused and re-scored at the original risk set,archived predictions
+Random Forest | A+C,NA,OK,Reused and re-scored at the original risk set,archived predictions
+Random Forest | A+B+C,NA,OK,Reused and re-scored at the original risk set,archived predictions
+Random Forest | A+B+fixed,NA,OK,Reused and re-scored at the original risk set,archived predictions
+Logistic | A+B+C,NA,OK,Reused and re-scored at the original risk set,archived predictions
+XGBoost | A+B+C,NA,OK,Reused and re-scored at the original risk set,archived predictions
+History + static,NA,OK,Locked evaluation,temporal task A
+Shared history,NA,OK,Locked evaluation,temporal task A
+History + shrunk,NA,OK,Locked evaluation,temporal task A
+History + window,NA,OK,Locked evaluation,temporal task A
+History + fixed,NA,OK,Locked evaluation,temporal task A
+Shared base,NA,OK,Locked evaluation,temporal task A
+Separate base,NA,OK,Locked evaluation,temporal task A
+Separate history,NA,OK,Locked evaluation,temporal task A
+Locked transition,NA,OK,Locked evaluation,temporal task A
+Locked frequency,NA,OK,Locked evaluation,temporal task A
+Locked frequency,NA,OK,Locked evaluation,temporal task B
+Copy state,NA,OK,Locked evaluation,temporal task B
+Separate history,NA,OK,Locked evaluation,temporal task B
+Shared history,NA,OK,Locked evaluation,temporal task B
+History + shrunk,NA,OK,Locked evaluation,temporal task B
+Locked frequency,NA,OK,Locked evaluation,temporal task C
+Copy state,NA,OK,Locked evaluation,temporal task C
+Separate history,NA,OK,Locked evaluation,temporal task C
+Shared history,NA,OK,Locked evaluation,temporal task C
+History + shrunk,NA,OK,Locked evaluation,temporal task C
+Intercept update,NA,SKIPPED,Not retained by rolling selection or a required control,temporal task A
+Pooled CatBoost,NA,SKIPPED,Not retained by rolling selection or a required control,temporal task A
+Recent weighted,NA,SKIPPED,Not retained by rolling selection or a required control,temporal task A
+Refitting original 15 comparators,NA,SKIPPED,Stored predictions available,scope
+New external validation,NA,SKIPPED,No equivalent property-level outcome in the assessed sources,scope
+New neural architectures and stacking,NA,SKIPPED,No additional search after the four planned directions,scope
+Dedicated re-entry classifier,NA,SKIPPED,Only descriptive recurrence contrasts planned,scope
+New untouched test period,NA,SKIPPED,Snapshot and 3-year maturity do not provide one,scope

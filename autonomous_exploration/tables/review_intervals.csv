@@ -1,0 +1,33 @@
+method,reference,k,scope,events,recall_difference,low,high,draws
+History + shrunk,Shared history,1,all,94,0,0,0,500
+History + shrunk,Shared history,1,rare,40,0,0,0,500
+History + shrunk,Historical frequency,1,all,94,-0.0212765957447,-0.0484361547164,-0.00261145885382,500
+History + shrunk,Historical frequency,1,rare,40,-0.025,-0.0867785772822,-0.00051812111033,500
+History + shrunk,FT-Transformer,1,all,94,0.0212765957447,-0.0328250885384,0.0825715949915,500
+History + shrunk,FT-Transformer,1,rare,40,0,0,0,500
+History + shrunk,Uniform random expectation,1,all,94,0.212732185073,0.129516822272,0.304428074391,500
+History + shrunk,Uniform random expectation,1,rare,40,-0.133412698413,-0.142661701922,-0.123882767446,500
+History + shrunk,Shared history,2,all,94,0,0,0,500
+History + shrunk,Shared history,2,rare,40,0,0,0,500
+History + shrunk,Historical frequency,2,all,94,0,-0.0499634739566,0.0522799276729,500
+History + shrunk,Historical frequency,2,rare,40,-0.025,-0.11690531811,0.0543124768757,500
+History + shrunk,FT-Transformer,2,all,94,0.031914893617,-0.02603323592,0.0899595929942,500
+History + shrunk,FT-Transformer,2,rare,40,0.025,0.00051812111033,0.0867785772822,500
+History + shrunk,Uniform random expectation,2,all,94,0.223336710571,0.132179245212,0.31471871004,500
+History + shrunk,Uniform random expectation,2,rare,40,-0.216825396825,-0.265485687542,-0.146139921928,500
+History + shrunk,Shared history,3,all,94,0,0,0,500
+History + shrunk,Shared history,3,rare,40,0,0,0,500
+History + shrunk,Historical frequency,3,all,94,0,-0.0306642828542,0.0299337055804,500
+History + shrunk,Historical frequency,3,rare,40,0,-0.0712453177454,0.0695352942203,500
+History + shrunk,FT-Transformer,3,all,94,0.0106382978723,-0.0422128494069,0.0671255126141,500
+History + shrunk,FT-Transformer,3,rare,40,0.025,-0.0885033082906,0.126182436355,500
+History + shrunk,Uniform random expectation,3,all,94,0.265856129686,0.167793515143,0.360343562599,500
+History + shrunk,Uniform random expectation,3,rare,40,-0.150238095238,-0.252365164671,-0.0321374139079,500
+History + shrunk,Shared history,5,all,94,0,0,0,500
+History + shrunk,Shared history,5,rare,40,0,0,0,500
+History + shrunk,Historical frequency,5,all,94,0.031914893617,-0.0279899565597,0.104035393325,500
+History + shrunk,Historical frequency,5,rare,40,0.075,-0.0727654454401,0.225815789083,500
+History + shrunk,FT-Transformer,5,all,94,0.063829787234,0.0136336205555,0.134136529583,500
+History + shrunk,FT-Transformer,5,rare,40,0.15,0.0321770654809,0.287939729744,500
+History + shrunk,Uniform random expectation,5,all,94,0.172703478555,0.10057070462,0.24359049083,500
+History + shrunk,Uniform random expectation,5,rare,40,-0.117063492063,-0.219840166103,0.0112695569619,500

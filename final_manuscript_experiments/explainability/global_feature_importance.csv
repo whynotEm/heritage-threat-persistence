@@ -1,0 +1,184 @@
+model,task,feature,group,mean_abs_SHAP,unit,coefficient_SD,n,rank
+History + shrunk,A,prior_count,Reporting history,0.23345307969,log odds,0.14697384901,4512,1
+History + shrunk,A,year,Calendar / age,0.21409002954,log odds,-0.080595838441,4512,2
+History + shrunk,A,log_prior_hits,Target history,0.16984953467,log odds,0.24704354132,4512,3
+History + shrunk,A,target_F07,Target identity,0.158548575,log odds,-0.25281571714,4512,4
+History + shrunk,A,target_F03,Target identity,0.14948635313,log odds,-0.23207027629,4512,5
+History + shrunk,A,target_F01,Target identity,0.14274587735,log odds,0.33847536547,4512,6
+History + shrunk,A,target_F02,Target identity,0.11924782081,log odds,0.21380339322,4512,7
+History + shrunk,A,target_F13,Target identity,0.1058016482,log odds,0.40267789916,4512,8
+History + shrunk,A,target_F04,Target identity,0.10221621955,log odds,-0.15933695658,4512,9
+History + shrunk,A,F07,Current list,0.10193404475,log odds,-0.15667960744,4512,10
+History + shrunk,A,target_F08,Target identity,0.098848089864,log odds,0.17564256302,4512,11
+History + shrunk,A,F05,Current list,0.088961368516,log odds,-0.11889866346,4512,12
+History + shrunk,A,F11,Current list,0.083288218245,log odds,0.1383769689,4512,13
+History + shrunk,A,region_Europe and North America,Region,0.079688362294,log odds,-0.091370575226,4512,14
+History + shrunk,A,new_last_time,Continuity / change,0.07526986794,log odds,0.12391232899,4512,15
+History + shrunk,A,region_Arab States,Region,0.073460814382,log odds,0.07596418624,4512,16
+History + shrunk,A,target_F10,Target identity,0.070556896178,log odds,-0.11031060638,4512,17
+History + shrunk,A,current_run,Continuity / change,0.06813736517,log odds,-0.044433260454,4512,18
+History + shrunk,A,F01,Current list,0.066070335563,log odds,-0.065728491183,4512,19
+History + shrunk,A,target_F05,Target identity,0.059830377698,log odds,-0.097377095679,4512,20
+History + shrunk,A,F04,Current list,0.058991504429,log odds,0.11518370697,4512,21
+History + shrunk,A,F09,Current list,0.05698403889,log odds,-0.061070235487,4512,22
+History + shrunk,A,target_F09,Target identity,0.055304705899,log odds,0.096813058959,4512,23
+History + shrunk,A,region_Latin America and the Caribbean,Region,0.050036511015,log odds,0.074738611463,4512,24
+History + shrunk,A,log_years_last,Recency,0.049069362262,log odds,-0.057173626961,4512,25
+History + shrunk,A,last_turnover,Continuity / change,0.046707444862,log odds,0.077859414667,4512,26
+History + shrunk,A,F08,Current list,0.044430217097,log odds,0.048583523116,4512,27
+History + shrunk,A,decayed_share,Target history,0.042376671157,log odds,-0.11465877904,4512,28
+History + shrunk,A,target_F11,Target identity,0.040510564559,log odds,-0.064309348352,4512,29
+History + shrunk,A,prior_share,Target history,0.037552539333,log odds,-0.08612234079,4512,30
+History + shrunk,A,ever_target,Target history,0.037085072776,log odds,0.053124251267,4512,31
+History + shrunk,A,reports5,Reporting history,0.033183218246,log odds,-0.046670266546,4512,32
+History + shrunk,A,last3_share,Target history,0.032572024213,log odds,0.096405495586,4512,33
+History + shrunk,A,since_prior,Reporting history,0.031611433986,log odds,0.056997888686,4512,34
+History + shrunk,A,previous_hit,Continuity / change,0.02862414839,log odds,0.12221528642,4512,35
+History + shrunk,A,n_current,Current list,0.027624063643,log odds,-0.028209043329,4512,36
+History + shrunk,A,F12,Current list,0.026791029842,log odds,0.076317297513,4512,37
+History + shrunk,A,shrink_avg,Transitions,0.023728596689,log odds,-0.044103027669,4512,38
+History + shrunk,A,region_Africa,Region,0.020118722131,log odds,-0.028480522265,4512,39
+History + shrunk,A,combo_run,Continuity / change,0.014703626384,log odds,-0.010590237913,4512,40
+History + shrunk,A,shrink_peak,Transitions,0.01180091605,log odds,0.017228105703,4512,41
+History + shrunk,A,F10,Current list,0.011754800489,log odds,0.022750386253,4512,42
+History + shrunk,A,F02,Current list,0.011214901399,log odds,-0.011895215175,4512,43
+History + shrunk,A,F03,Current list,0.0084276247426,log odds,-0.017268214688,4512,44
+History + shrunk,A,region_Asia and the Pacific,Region,0.0077032441584,log odds,-0.0093540520936,4512,45
+History + shrunk,A,F06,Current list,0.0072340397193,log odds,0.01420168947,4512,46
+History + shrunk,A,F13,Current list,0.0059797467081,log odds,0.0079339893966,4512,47
+History + shrunk,A,rate,Category rate,0.0033024295043,log odds,-0.004560162531,4512,48
+History + shrunk,A,previous_observed,Reporting history,0.0025311065477,log odds,-0.0039048505986,4512,49
+History + shrunk,A,age,Calendar / age,0.0020740787317,log odds,-0.0013102816596,4512,50
+History + shrunk,A,current,Current list,0,log odds,0,4512,51
+History + shrunk,B,current,Current list,1.4854439081,log odds,1.6212182845,6325,1
+History + shrunk,B,target_F13,Target identity,0.31191804021,log odds,0.54250429769,6325,2
+History + shrunk,B,log_prior_hits,Target history,0.26695504644,log odds,0.2433935478,6325,3
+History + shrunk,B,ever_target,Target history,0.18121739718,log odds,0.18388676431,6325,4
+History + shrunk,B,target_F01,Target identity,0.17874345905,log odds,0.3108800461,6325,5
+History + shrunk,B,target_F03,Target identity,0.16473229532,log odds,-0.28651109157,6325,6
+History + shrunk,B,previous_hit,Continuity / change,0.15214404771,log odds,0.17008445511,6325,7
+History + shrunk,B,last3_share,Target history,0.14152357185,log odds,0.15448653803,6325,8
+History + shrunk,B,decayed_share,Target history,0.10498068007,log odds,-0.11919826151,6325,9
+History + shrunk,B,log_years_last,Recency,0.10487270962,log odds,-0.10042271155,6325,10
+History + shrunk,B,target_F10,Target identity,0.10277169556,log odds,-0.17874595033,6325,11
+History + shrunk,B,F01,Current list,0.098406052187,log odds,-0.099432830022,6325,12
+History + shrunk,B,target_F04,Target identity,0.093342962466,log odds,-0.16234700072,6325,13
+History + shrunk,B,shrink_peak,Transitions,0.089384488587,log odds,-0.11269959336,6325,14
+History + shrunk,B,year,Calendar / age,0.086681576718,log odds,-0.032698114506,6325,15
+History + shrunk,B,target_F07,Target identity,0.086481260845,log odds,-0.15041276756,6325,16
+History + shrunk,B,new_last_time,Continuity / change,0.082935334964,log odds,0.13435062493,6325,17
+History + shrunk,B,region_Arab States,Region,0.082220462531,log odds,0.08529481845,6325,18
+History + shrunk,B,target_F11,Target identity,0.080378274868,log odds,-0.13979813264,6325,19
+History + shrunk,B,target_F02,Target identity,0.077651977711,log odds,0.13505641291,6325,20
+History + shrunk,B,target_F05,Target identity,0.064144736626,log odds,-0.11156390721,6325,21
+History + shrunk,B,age,Calendar / age,0.054756002187,log odds,0.034539783046,6325,22
+History + shrunk,B,shrink_avg,Transitions,0.053560278739,log odds,0.080274628287,6325,23
+History + shrunk,B,F09,Current list,0.05317827488,log odds,-0.056125199757,6325,24
+History + shrunk,B,previous_observed,Reporting history,0.050053637267,log odds,-0.081652493374,6325,25
+History + shrunk,B,region_Europe and North America,Region,0.045357513565,log odds,-0.052998390735,6325,26
+History + shrunk,B,region_Asia and the Pacific,Region,0.044320825427,log odds,-0.054134954423,6325,27
+History + shrunk,B,F04,Current list,0.04150180227,log odds,0.072980454439,6325,28
+History + shrunk,B,F10,Current list,0.041388184037,log odds,0.070623288077,6325,29
+History + shrunk,B,prior_share,Target history,0.038768428533,log odds,0.046991782318,6325,30
+History + shrunk,B,combo_run,Continuity / change,0.038563711741,log odds,-0.027901306265,6325,31
+History + shrunk,B,n_current,Current list,0.034458998087,log odds,-0.035199820971,6325,32
+History + shrunk,B,rate,Category rate,0.033727292399,log odds,-0.042916892814,6325,33
+History + shrunk,B,last_turnover,Continuity / change,0.032739764188,log odds,-0.053716306508,6325,34
+History + shrunk,B,F13,Current list,0.027457775687,log odds,-0.038466931772,6325,35
+History + shrunk,B,region_Latin America and the Caribbean,Region,0.026509727568,log odds,0.039432507748,6325,36
+History + shrunk,B,since_prior,Reporting history,0.020250926001,log odds,0.037873618215,6325,37
+History + shrunk,B,F08,Current list,0.014760894313,log odds,-0.015458267864,6325,38
+History + shrunk,B,F05,Current list,0.01283745816,log odds,0.015650915459,6325,39
+History + shrunk,B,target_F09,Target identity,0.012325575711,log odds,0.021437290996,6325,40
+History + shrunk,B,F11,Current list,0.011876849976,log odds,0.01791679338,6325,41
+History + shrunk,B,target_F08,Target identity,0.011212173008,log odds,0.019500802323,6325,42
+History + shrunk,B,reports5,Reporting history,0.0099120621663,log odds,-0.014294891135,6325,43
+History + shrunk,B,F07,Current list,0.0086354776603,log odds,-0.01265035353,6325,44
+History + shrunk,B,current_run,Continuity / change,0.0079438641039,log odds,-0.005367956867,6325,45
+History + shrunk,B,F06,Current list,0.0040968817868,log odds,0.0078705486444,6325,46
+History + shrunk,B,prior_count,Reporting history,0.0032990385431,log odds,0.0020848493488,6325,47
+History + shrunk,B,F02,Current list,0.0028696524343,log odds,-0.0029433673434,6325,48
+History + shrunk,B,F12,Current list,0.0023387075119,log odds,0.0081702048672,6325,49
+History + shrunk,B,F03,Current list,0.0014682208587,log odds,-0.0025880633773,6325,50
+History + shrunk,B,region_Africa,Region,0.00077771757565,log odds,-0.0010946035903,6325,51
+History + shrunk,C,target_F13,Target identity,0.53312301431,log odds,0.59417508323,1813,1
+History + shrunk,C,prior_count,Reporting history,0.30819379966,log odds,-0.20235519949,1813,2
+History + shrunk,C,rate,Category rate,0.26614285639,log odds,-0.41298735512,1813,3
+History + shrunk,C,year,Calendar / age,0.23378852307,log odds,0.088178385405,1813,4
+History + shrunk,C,log_prior_hits,Target history,0.21917287206,log odds,0.19378159613,1813,5
+History + shrunk,C,F11,Current list,0.16218014912,log odds,-0.20810602036,1813,6
+History + shrunk,C,last_turnover,Continuity / change,0.16207892957,log odds,-0.25548336449,1813,7
+History + shrunk,C,ever_target,Target history,0.14693683319,log odds,0.22150024092,1813,8
+History + shrunk,C,current_run,Continuity / change,0.13719616868,log odds,0.097916711016,1813,9
+History + shrunk,C,new_last_time,Continuity / change,0.12241184367,log odds,0.18910145043,1813,10
+History + shrunk,C,target_F08,Target identity,0.12207778284,log odds,-0.20196887215,1813,11
+History + shrunk,C,target_F01,Target identity,0.12024107223,log odds,0.14958546163,1813,12
+History + shrunk,C,last3_share,Target history,0.11452230424,log odds,0.14374478146,1813,13
+History + shrunk,C,region_Arab States,Region,0.10550890544,log odds,0.11068750569,1813,14
+History + shrunk,C,region_Asia and the Pacific,Region,0.10523756306,log odds,-0.13048024789,1813,15
+History + shrunk,C,F01,Current list,0.10456711555,log odds,-0.1166268877,1813,16
+History + shrunk,C,target_F03,Target identity,0.10360504268,log odds,-0.32657301267,1813,17
+History + shrunk,C,target_F09,Target identity,0.10255686323,log odds,-0.17473563786,1813,18
+History + shrunk,C,F09,Current list,0.092138579591,log odds,-0.095237189481,1813,19
+History + shrunk,C,target_F10,Target identity,0.091106232505,log odds,-0.26780638606,1813,20
+History + shrunk,C,log_years_last,Recency,0.089401548796,log odds,-0.10127604033,1813,21
+History + shrunk,C,n_current,Current list,0.082753481379,log odds,-0.092576928239,1813,22
+History + shrunk,C,target_F11,Target identity,0.07697731646,log odds,-0.19651603739,1813,23
+History + shrunk,C,target_F07,Target identity,0.074924442143,log odds,-0.18537218756,1813,24
+History + shrunk,C,target_F05,Target identity,0.070613990428,log odds,-0.15058460394,1813,25
+History + shrunk,C,F05,Current list,0.065188377191,log odds,0.069974707177,1813,26
+History + shrunk,C,combo_run,Continuity / change,0.059880127523,log odds,0.043439310162,1813,27
+History + shrunk,C,decayed_share,Target history,0.058921352237,log odds,-0.076692724446,1813,28
+History + shrunk,C,prior_share,Target history,0.051413372982,log odds,0.067776145164,1813,29
+History + shrunk,C,age,Calendar / age,0.050743615088,log odds,0.032473372637,1813,30
+History + shrunk,C,F10,Current list,0.046152901624,log odds,0.06431184077,1813,31
+History + shrunk,C,F04,Current list,0.035456889971,log odds,-0.051954222959,1813,32
+History + shrunk,C,target_F04,Target identity,0.03347220831,log odds,-0.10025680646,1813,33
+History + shrunk,C,F07,Current list,0.031314885094,log odds,0.041693810816,1813,34
+History + shrunk,C,target_F02,Target identity,0.028062562091,log odds,-0.045477679903,1813,35
+History + shrunk,C,F03,Current list,0.027823907627,log odds,0.038755330911,1813,36
+History + shrunk,C,shrink_avg,Transitions,0.020720327821,log odds,-0.035224481747,1813,37
+History + shrunk,C,shrink_peak,Transitions,0.018121145957,log odds,0.026578653292,1813,38
+History + shrunk,C,region_Europe and North America,Region,0.016929680625,log odds,0.020920745276,1813,39
+History + shrunk,C,F06,Current list,0.016123152353,log odds,-0.029117312526,1813,40
+History + shrunk,C,F13,Current list,0.014064889864,log odds,-0.024457391198,1813,41
+History + shrunk,C,previous_observed,Reporting history,0.011277939546,log odds,-0.022460620441,1813,42
+History + shrunk,C,F12,Current list,0.0090245430408,log odds,-0.047937865327,1813,43
+History + shrunk,C,reports5,Reporting history,0.0081339738184,log odds,0.012562975261,1813,44
+History + shrunk,C,region_Latin America and the Caribbean,Region,0.0067413288709,log odds,-0.0098870107628,1813,45
+History + shrunk,C,previous_hit,Continuity / change,0.0063489586903,log odds,0.0086931103869,1813,46
+History + shrunk,C,region_Africa,Region,0.0043518662329,log odds,0.0060581698688,1813,47
+History + shrunk,C,F02,Current list,0.0039571195574,log odds,0.0038817697948,1813,48
+History + shrunk,C,F08,Current list,0.0033036012497,log odds,-0.0032914651112,1813,49
+History + shrunk,C,since_prior,Reporting history,0.0013027525869,log odds,-0.0026616455062,1813,50
+History + shrunk,C,current,Current list,0,log odds,0,1813,51
+Random Forest | A+B+C,A,year,Calendar / age,0.0097168556636,probability,NA,4512,1
+Random Forest | A+B+C,A,prior_count,Reporting history,0.009223954638,probability,NA,4512,2
+Random Forest | A+B+C,A,age,Calendar / age,0.0090300541671,probability,NA,4512,3
+Random Forest | A+B+C,A,static_max,Co-occurrence,0.0071126546411,probability,NA,4512,4
+Random Forest | A+B+C,A,static_mean,Co-occurrence,0.0061233571282,probability,NA,4512,5
+Random Forest | A+B+C,A,max_transition_excess,Transitions,0.0059667256723,probability,NA,4512,6
+Random Forest | A+B+C,A,base_rate,Category rate,0.0058984133573,probability,NA,4512,7
+Random Forest | A+B+C,A,prior_share,Target history,0.0058864063634,probability,NA,4512,8
+Random Forest | A+B+C,A,mean_transition_excess,Transitions,0.0056387841802,probability,NA,4512,9
+Random Forest | A+B+C,A,n_current,Current list,0.0055088193601,probability,NA,4512,10
+Random Forest | A+B+C,A,ever_target,Target history,0.0050795660722,probability,NA,4512,11
+Random Forest | A+B+C,A,since_prior,Reporting history,0.0045279868966,probability,NA,4512,12
+Random Forest | A+B+C,A,region_Arab States,Region,0.0044904295141,probability,NA,4512,13
+Random Forest | A+B+C,A,F09,Current list,0.0033698430462,probability,NA,4512,14
+Random Forest | A+B+C,A,region_Europe and North America,Region,0.0029952720949,probability,NA,4512,15
+Random Forest | A+B+C,A,F02,Current list,0.0025040345176,probability,NA,4512,16
+Random Forest | A+B+C,A,region_Latin America and the Caribbean,Region,0.0023018836796,probability,NA,4512,17
+Random Forest | A+B+C,A,region_Asia and the Pacific,Region,0.0022893368712,probability,NA,4512,18
+Random Forest | A+B+C,A,F11,Current list,0.0022386651931,probability,NA,4512,19
+Random Forest | A+B+C,A,region_Africa,Region,0.0020158234789,probability,NA,4512,20
+Random Forest | A+B+C,A,F08,Current list,0.00198761949,probability,NA,4512,21
+Random Forest | A+B+C,A,F01,Current list,0.0013719810558,probability,NA,4512,22
+Random Forest | A+B+C,A,F04,Current list,0.0012396433168,probability,NA,4512,23
+Random Forest | A+B+C,A,F07,Current list,0.00098595786723,probability,NA,4512,24
+Random Forest | A+B+C,A,F10,Current list,0.00091808489149,probability,NA,4512,25
+Random Forest | A+B+C,A,F13,Current list,0.00073678507723,probability,NA,4512,26
+Random Forest | A+B+C,A,F06,Current list,0.00062351989426,probability,NA,4512,27
+Random Forest | A+B+C,A,F05,Current list,0.00048679541874,probability,NA,4512,28
+Random Forest | A+B+C,A,F03,Current list,0.00042200923337,probability,NA,4512,29
+Random Forest | A+B+C,A,F12,Current list,7.3398994065e-05,probability,NA,4512,30

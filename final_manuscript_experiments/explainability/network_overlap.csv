@@ -1,0 +1,145 @@
+target,feature,compared,n,spearman
+All,shrink_avg,rate,4512,0.1917661344
+All,shrink_avg,prior_share,4512,0.027513404149
+All,shrink_avg,previous_hit,4512,0.017023608185
+All,shrink_avg,n_current,4512,0.17371967553
+All,shrink_avg,prior_count,4512,0.00039438251465
+All,shrink_avg,Shared history,4512,0.22954646222
+All,shrink_peak,rate,4512,0.16200005381
+All,shrink_peak,prior_share,4512,0.086263026782
+All,shrink_peak,previous_hit,4512,0.011739767343
+All,shrink_peak,n_current,4512,0.50516289271
+All,shrink_peak,prior_count,4512,0.16638418616
+All,shrink_peak,Shared history,4512,0.22821334356
+F01,shrink_avg,rate,208,NA
+F01,shrink_avg,prior_share,208,0.11760063541
+F01,shrink_avg,previous_hit,208,0.068882025559
+F01,shrink_avg,n_current,208,0.064102750364
+F01,shrink_avg,prior_count,208,-0.077322350712
+F01,shrink_avg,Shared history,208,0.38069409832
+F01,shrink_peak,rate,208,NA
+F01,shrink_peak,prior_share,208,0.19231366509
+F01,shrink_peak,previous_hit,208,-0.046773546367
+F01,shrink_peak,n_current,208,0.51323970801
+F01,shrink_peak,prior_count,208,0.24974015264
+F01,shrink_peak,Shared history,208,0.38412667744
+F02,shrink_avg,rate,383,NA
+F02,shrink_avg,prior_share,383,-0.026869541724
+F02,shrink_avg,previous_hit,383,0.0041848951376
+F02,shrink_avg,n_current,383,0.15756608228
+F02,shrink_avg,prior_count,383,-0.092015359158
+F02,shrink_avg,Shared history,383,0.3228469198
+F02,shrink_peak,rate,383,NA
+F02,shrink_peak,prior_share,383,0.036682224089
+F02,shrink_peak,previous_hit,383,-0.027426952608
+F02,shrink_peak,n_current,383,0.664444884
+F02,shrink_peak,prior_count,383,0.19555217098
+F02,shrink_peak,Shared history,383,0.3055284804
+F03,shrink_avg,rate,530,NA
+F03,shrink_avg,prior_share,530,0.19400347389
+F03,shrink_avg,previous_hit,530,0.050716996732
+F03,shrink_avg,n_current,530,0.31244679769
+F03,shrink_avg,prior_count,530,0.13042975123
+F03,shrink_avg,Shared history,530,0.24137545355
+F03,shrink_peak,rate,530,NA
+F03,shrink_peak,prior_share,530,0.1526128894
+F03,shrink_peak,previous_hit,530,0.012672242295
+F03,shrink_peak,n_current,530,0.63798054761
+F03,shrink_peak,prior_count,530,0.27279711077
+F03,shrink_peak,Shared history,530,0.18407808149
+F04,shrink_avg,rate,524,NA
+F04,shrink_avg,prior_share,524,0.0032898174136
+F04,shrink_avg,previous_hit,524,0.053407326591
+F04,shrink_avg,n_current,524,0.42238787898
+F04,shrink_avg,prior_count,524,0.026571160244
+F04,shrink_avg,Shared history,524,0.23381015179
+F04,shrink_peak,rate,524,NA
+F04,shrink_peak,prior_share,524,0.088095952186
+F04,shrink_peak,previous_hit,524,0.038514524413
+F04,shrink_peak,n_current,524,0.73300012882
+F04,shrink_peak,prior_count,524,0.22777918945
+F04,shrink_peak,Shared history,524,0.19785438689
+F05,shrink_avg,rate,476,NA
+F05,shrink_avg,prior_share,476,0.051898857717
+F05,shrink_avg,previous_hit,476,0.01747359739
+F05,shrink_avg,n_current,476,0.33565118001
+F05,shrink_avg,prior_count,476,0.046989856515
+F05,shrink_avg,Shared history,476,0.2363818886
+F05,shrink_peak,rate,476,NA
+F05,shrink_peak,prior_share,476,0.11124168749
+F05,shrink_peak,previous_hit,476,0.047023836604
+F05,shrink_peak,n_current,476,0.66338198883
+F05,shrink_peak,prior_count,476,0.17788535829
+F05,shrink_peak,Shared history,476,0.32201088271
+F07,shrink_avg,rate,498,NA
+F07,shrink_avg,prior_share,498,-0.11319992548
+F07,shrink_avg,previous_hit,498,-0.0022566677062
+F07,shrink_avg,n_current,498,-0.28106399325
+F07,shrink_avg,prior_count,498,-0.16860132595
+F07,shrink_avg,Shared history,498,-0.05890047388
+F07,shrink_peak,rate,498,NA
+F07,shrink_peak,prior_share,498,-0.052921811726
+F07,shrink_peak,previous_hit,498,-0.09301337169
+F07,shrink_peak,n_current,498,0.2489699404
+F07,shrink_peak,prior_count,498,0.039861737739
+F07,shrink_peak,Shared history,498,0.00024757529421
+F08,shrink_avg,rate,391,NA
+F08,shrink_avg,prior_share,391,0.059927169979
+F08,shrink_avg,previous_hit,391,0.038573040592
+F08,shrink_avg,n_current,391,0.24833277296
+F08,shrink_avg,prior_count,391,0.25516895117
+F08,shrink_avg,Shared history,391,0.20958413314
+F08,shrink_peak,rate,391,NA
+F08,shrink_peak,prior_share,391,0.017181176368
+F08,shrink_peak,previous_hit,391,0.005069467483
+F08,shrink_peak,n_current,391,0.58830746121
+F08,shrink_peak,prior_count,391,0.31623864867
+F08,shrink_peak,Shared history,391,0.16864548704
+F09,shrink_avg,rate,404,NA
+F09,shrink_avg,prior_share,404,-0.034083188127
+F09,shrink_avg,previous_hit,404,0.021227197205
+F09,shrink_avg,n_current,404,0.18338104282
+F09,shrink_avg,prior_count,404,-0.15317424391
+F09,shrink_avg,Shared history,404,0.24434360505
+F09,shrink_peak,rate,404,NA
+F09,shrink_peak,prior_share,404,0.094459163204
+F09,shrink_peak,previous_hit,404,0.080546993924
+F09,shrink_peak,n_current,404,0.67643547013
+F09,shrink_peak,prior_count,404,0.12112265872
+F09,shrink_peak,Shared history,404,0.26238082132
+F10,shrink_avg,rate,521,NA
+F10,shrink_avg,prior_share,521,0.041712488032
+F10,shrink_avg,previous_hit,521,0.022162409678
+F10,shrink_avg,n_current,521,0.23310032239
+F10,shrink_avg,prior_count,521,-0.084724113743
+F10,shrink_avg,Shared history,521,0.15515878255
+F10,shrink_peak,rate,521,NA
+F10,shrink_peak,prior_share,521,0.051219242138
+F10,shrink_peak,previous_hit,521,-0.006140376572
+F10,shrink_peak,n_current,521,0.6197305528
+F10,shrink_peak,prior_count,521,0.098770592107
+F10,shrink_peak,Shared history,521,0.12044707465
+F11,shrink_avg,rate,503,NA
+F11,shrink_avg,prior_share,503,-0.17649758015
+F11,shrink_avg,previous_hit,503,0.029157581361
+F11,shrink_avg,n_current,503,-0.05469361072
+F11,shrink_avg,prior_count,503,-0.10651007248
+F11,shrink_avg,Shared history,503,0.064524688555
+F11,shrink_peak,rate,503,NA
+F11,shrink_peak,prior_share,503,-0.022805880193
+F11,shrink_peak,previous_hit,503,0.030477126308
+F11,shrink_peak,n_current,503,0.56976141617
+F11,shrink_peak,prior_count,503,0.14403120401
+F11,shrink_peak,Shared history,503,0.0013662837144
+F13,shrink_avg,rate,74,NA
+F13,shrink_avg,prior_share,74,-0.44200422029
+F13,shrink_avg,previous_hit,74,-0.15394957271
+F13,shrink_avg,n_current,74,-0.23177161043
+F13,shrink_avg,prior_count,74,-0.47950806465
+F13,shrink_avg,Shared history,74,-0.42481984351
+F13,shrink_peak,rate,74,NA
+F13,shrink_peak,prior_share,74,-0.38991303182
+F13,shrink_peak,previous_hit,74,-0.20325766551
+F13,shrink_peak,n_current,74,0.1195801348
+F13,shrink_peak,prior_count,74,-0.3304737135
+F13,shrink_peak,Shared history,74,-0.40191812653

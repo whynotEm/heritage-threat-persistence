@@ -1,0 +1,39 @@
+model,task,group,unit,mean_abs_sum,sum_mean_abs,within_target
+History + shrunk,A,Calendar / age,log odds,0.21547357337,0.21616410827,0.028444473851
+History + shrunk,A,Category rate,log odds,0.0033024295043,0.0033024295043,0
+History + shrunk,A,Continuity / change,log odds,0.19377111759,0.23344245274,0.11807191893
+History + shrunk,A,Current list,log odds,0.22788623989,0.59968593403,0.22176859811
+History + shrunk,A,Recency,log odds,0.049069362262,0.049069362262,0.058442977501
+History + shrunk,A,Region,log odds,0.14439568555,0.23100765398,0.14938101885
+History + shrunk,A,Reporting history,log odds,0.23019691988,0.30077883847,0.20114138684
+History + shrunk,A,Target history,log odds,0.1555293079,0.31943584215,0.17725340585
+History + shrunk,A,Target identity,log odds,0.5851749619,1.1030971282,3.094205349e-18
+History + shrunk,A,Transitions,log odds,0.01540654249,0.035529512738,0.012787045014
+History + shrunk,B,Calendar / age,log odds,0.055450573486,0.1414375789,0.04607600577
+History + shrunk,B,Category rate,log odds,0.033727292399,0.033727292399,3.1540426836e-19
+History + shrunk,B,Continuity / change,log odds,0.18743796222,0.31432672271,0.1492349205
+History + shrunk,B,Current list,log odds,1.4950452865,1.840719138,1.1133171537
+History + shrunk,B,Recency,log odds,0.10487270962,0.10487270962,0.1021737896
+History + shrunk,B,Region,log odds,0.13214127386,0.19918624667,0.1355443394
+History + shrunk,B,Reporting history,log odds,0.051280119586,0.083515663977,0.050350028918
+History + shrunk,B,Target history,log odds,0.51489249956,0.73344512407,0.43776851411
+History + shrunk,B,Target identity,log odds,0.65103634825,1.1837024514,5.0464682938e-18
+History + shrunk,B,Transitions,log odds,0.057672775432,0.14294476733,0.058816309691
+History + shrunk,C,Calendar / age,log odds,0.27222852773,0.28453213816,0.049270928852
+History + shrunk,C,Category rate,log odds,0.26614285639,0.26614285639,0
+History + shrunk,C,Continuity / change,log odds,0.22757997719,0.48791602814,0.18020682029
+History + shrunk,C,Current list,log odds,0.23294961192,0.69404959321,0.22107140393
+History + shrunk,C,Recency,log odds,0.089401548796,0.089401548796,0.063917364646
+History + shrunk,C,Region,log odds,0.16174074782,0.23876934423,0.15560232176
+History + shrunk,C,Reporting history,log odds,0.3117300527,0.32890846561,0.25760167292
+History + shrunk,C,Target history,log odds,0.43746173477,0.59096673471,0.27811107456
+History + shrunk,C,Target identity,log odds,0.82503239318,1.3567605272,2.7357536473e-17
+History + shrunk,C,Transitions,log odds,0.019279365939,0.038841473778,0.013716924024
+Random Forest | A+B+C,A,Calendar / age,probability,NA,0.018746909831,NA
+Random Forest | A+B+C,A,Category rate,probability,NA,0.0058984133573,NA
+Random Forest | A+B+C,A,Co-occurrence,probability,NA,0.013236011769,NA
+Random Forest | A+B+C,A,Current list,probability,NA,0.022467157356,NA
+Random Forest | A+B+C,A,Region,probability,NA,0.014092745639,NA
+Random Forest | A+B+C,A,Reporting history,probability,NA,0.013751941535,NA
+Random Forest | A+B+C,A,Target history,probability,NA,0.010965972436,NA
+Random Forest | A+B+C,A,Transitions,probability,NA,0.011605509852,NA

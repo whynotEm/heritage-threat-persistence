@@ -1,0 +1,4 @@
+method,reference,difference,low,high,draws
+Shared history,Separate history,0.0250676503246,0.00325713859161,0.0578120861125,500
+Shared history,Shared base,0.00778181310504,-0.0287779644566,0.0326876077292,500
+History + static,Shared history,0.00168458118432,-0.0124436028897,0.0118962793453,500

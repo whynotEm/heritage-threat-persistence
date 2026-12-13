@@ -1,0 +1,184 @@
+model,task,feature,group,unit
+DTNP,A,year,Calendar / age,probability
+DTNP,A,age,Calendar / age,probability
+DTNP,A,since_prior,Reporting history,probability
+DTNP,A,n_current,Current list,probability
+DTNP,A,prior_count,Reporting history,probability
+DTNP,A,ever_target,Target history,probability
+DTNP,A,prior_share,Target history,probability
+DTNP,A,base_rate,Category rate,probability
+DTNP,A,F01,Current list,probability
+DTNP,A,F02,Current list,probability
+DTNP,A,F03,Current list,probability
+DTNP,A,F04,Current list,probability
+DTNP,A,F05,Current list,probability
+DTNP,A,F06,Current list,probability
+DTNP,A,F07,Current list,probability
+DTNP,A,F08,Current list,probability
+DTNP,A,F09,Current list,probability
+DTNP,A,F10,Current list,probability
+DTNP,A,F11,Current list,probability
+DTNP,A,F12,Current list,probability
+DTNP,A,F13,Current list,probability
+DTNP,A,region_Africa,Region,probability
+DTNP,A,region_Arab States,Region,probability
+DTNP,A,region_Asia and the Pacific,Region,probability
+DTNP,A,region_Europe and North America,Region,probability
+DTNP,A,region_Latin America and the Caribbean,Region,probability
+DTNP,A,static_mean,Co-occurrence,probability
+DTNP,A,static_max,Co-occurrence,probability
+DTNP,A,mean_transition_excess,Transitions,probability
+DTNP,A,max_transition_excess,Transitions,probability
+History + shrunk,A,year,Calendar / age,log odds
+History + shrunk,A,age,Calendar / age,log odds
+History + shrunk,A,since_prior,Reporting history,log odds
+History + shrunk,A,n_current,Current list,log odds
+History + shrunk,A,prior_count,Reporting history,log odds
+History + shrunk,A,ever_target,Target history,log odds
+History + shrunk,A,prior_share,Target history,log odds
+History + shrunk,A,rate,Category rate,log odds
+History + shrunk,A,current,Current list,log odds
+History + shrunk,A,F01,Current list,log odds
+History + shrunk,A,F02,Current list,log odds
+History + shrunk,A,F03,Current list,log odds
+History + shrunk,A,F04,Current list,log odds
+History + shrunk,A,F05,Current list,log odds
+History + shrunk,A,F06,Current list,log odds
+History + shrunk,A,F07,Current list,log odds
+History + shrunk,A,F08,Current list,log odds
+History + shrunk,A,F09,Current list,log odds
+History + shrunk,A,F10,Current list,log odds
+History + shrunk,A,F11,Current list,log odds
+History + shrunk,A,F12,Current list,log odds
+History + shrunk,A,F13,Current list,log odds
+History + shrunk,A,region_Africa,Region,log odds
+History + shrunk,A,region_Arab States,Region,log odds
+History + shrunk,A,region_Asia and the Pacific,Region,log odds
+History + shrunk,A,region_Europe and North America,Region,log odds
+History + shrunk,A,region_Latin America and the Caribbean,Region,log odds
+History + shrunk,A,log_prior_hits,Target history,log odds
+History + shrunk,A,log_years_last,Recency,log odds
+History + shrunk,A,previous_hit,Continuity / change,log odds
+History + shrunk,A,current_run,Continuity / change,log odds
+History + shrunk,A,last3_share,Target history,log odds
+History + shrunk,A,decayed_share,Target history,log odds
+History + shrunk,A,reports5,Reporting history,log odds
+History + shrunk,A,last_turnover,Continuity / change,log odds
+History + shrunk,A,combo_run,Continuity / change,log odds
+History + shrunk,A,new_last_time,Continuity / change,log odds
+History + shrunk,A,previous_observed,Reporting history,log odds
+History + shrunk,A,shrink_avg,Transitions,log odds
+History + shrunk,A,shrink_peak,Transitions,log odds
+History + shrunk,A,target_F01,Target identity,log odds
+History + shrunk,A,target_F02,Target identity,log odds
+History + shrunk,A,target_F03,Target identity,log odds
+History + shrunk,A,target_F04,Target identity,log odds
+History + shrunk,A,target_F05,Target identity,log odds
+History + shrunk,A,target_F07,Target identity,log odds
+History + shrunk,A,target_F08,Target identity,log odds
+History + shrunk,A,target_F09,Target identity,log odds
+History + shrunk,A,target_F10,Target identity,log odds
+History + shrunk,A,target_F11,Target identity,log odds
+History + shrunk,A,target_F13,Target identity,log odds
+History + shrunk,B,year,Calendar / age,log odds
+History + shrunk,B,age,Calendar / age,log odds
+History + shrunk,B,since_prior,Reporting history,log odds
+History + shrunk,B,n_current,Current list,log odds
+History + shrunk,B,prior_count,Reporting history,log odds
+History + shrunk,B,ever_target,Target history,log odds
+History + shrunk,B,prior_share,Target history,log odds
+History + shrunk,B,rate,Category rate,log odds
+History + shrunk,B,current,Current list,log odds
+History + shrunk,B,F01,Current list,log odds
+History + shrunk,B,F02,Current list,log odds
+History + shrunk,B,F03,Current list,log odds
+History + shrunk,B,F04,Current list,log odds
+History + shrunk,B,F05,Current list,log odds
+History + shrunk,B,F06,Current list,log odds
+History + shrunk,B,F07,Current list,log odds
+History + shrunk,B,F08,Current list,log odds
+History + shrunk,B,F09,Current list,log odds
+History + shrunk,B,F10,Current list,log odds
+History + shrunk,B,F11,Current list,log odds
+History + shrunk,B,F12,Current list,log odds
+History + shrunk,B,F13,Current list,log odds
+History + shrunk,B,region_Africa,Region,log odds
+History + shrunk,B,region_Arab States,Region,log odds
+History + shrunk,B,region_Asia and the Pacific,Region,log odds
+History + shrunk,B,region_Europe and North America,Region,log odds
+History + shrunk,B,region_Latin America and the Caribbean,Region,log odds
+History + shrunk,B,log_prior_hits,Target history,log odds
+History + shrunk,B,log_years_last,Recency,log odds
+History + shrunk,B,previous_hit,Continuity / change,log odds
+History + shrunk,B,current_run,Continuity / change,log odds
+History + shrunk,B,last3_share,Target history,log odds
+History + shrunk,B,decayed_share,Target history,log odds
+History + shrunk,B,reports5,Reporting history,log odds
+History + shrunk,B,last_turnover,Continuity / change,log odds
+History + shrunk,B,combo_run,Continuity / change,log odds
+History + shrunk,B,new_last_time,Continuity / change,log odds
+History + shrunk,B,previous_observed,Reporting history,log odds
+History + shrunk,B,shrink_avg,Transitions,log odds
+History + shrunk,B,shrink_peak,Transitions,log odds
+History + shrunk,B,target_F01,Target identity,log odds
+History + shrunk,B,target_F02,Target identity,log odds
+History + shrunk,B,target_F03,Target identity,log odds
+History + shrunk,B,target_F04,Target identity,log odds
+History + shrunk,B,target_F05,Target identity,log odds
+History + shrunk,B,target_F07,Target identity,log odds
+History + shrunk,B,target_F08,Target identity,log odds
+History + shrunk,B,target_F09,Target identity,log odds
+History + shrunk,B,target_F10,Target identity,log odds
+History + shrunk,B,target_F11,Target identity,log odds
+History + shrunk,B,target_F13,Target identity,log odds
+History + shrunk,C,year,Calendar / age,log odds
+History + shrunk,C,age,Calendar / age,log odds
+History + shrunk,C,since_prior,Reporting history,log odds
+History + shrunk,C,n_current,Current list,log odds
+History + shrunk,C,prior_count,Reporting history,log odds
+History + shrunk,C,ever_target,Target history,log odds
+History + shrunk,C,prior_share,Target history,log odds
+History + shrunk,C,rate,Category rate,log odds
+History + shrunk,C,current,Current list,log odds
+History + shrunk,C,F01,Current list,log odds
+History + shrunk,C,F02,Current list,log odds
+History + shrunk,C,F03,Current list,log odds
+History + shrunk,C,F04,Current list,log odds
+History + shrunk,C,F05,Current list,log odds
+History + shrunk,C,F06,Current list,log odds
+History + shrunk,C,F07,Current list,log odds
+History + shrunk,C,F08,Current list,log odds
+History + shrunk,C,F09,Current list,log odds
+History + shrunk,C,F10,Current list,log odds
+History + shrunk,C,F11,Current list,log odds
+History + shrunk,C,F12,Current list,log odds
+History + shrunk,C,F13,Current list,log odds
+History + shrunk,C,region_Africa,Region,log odds
+History + shrunk,C,region_Arab States,Region,log odds
+History + shrunk,C,region_Asia and the Pacific,Region,log odds
+History + shrunk,C,region_Europe and North America,Region,log odds
+History + shrunk,C,region_Latin America and the Caribbean,Region,log odds
+History + shrunk,C,log_prior_hits,Target history,log odds
+History + shrunk,C,log_years_last,Recency,log odds
+History + shrunk,C,previous_hit,Continuity / change,log odds
+History + shrunk,C,current_run,Continuity / change,log odds
+History + shrunk,C,last3_share,Target history,log odds
+History + shrunk,C,decayed_share,Target history,log odds
+History + shrunk,C,reports5,Reporting history,log odds
+History + shrunk,C,last_turnover,Continuity / change,log odds
+History + shrunk,C,combo_run,Continuity / change,log odds
+History + shrunk,C,new_last_time,Continuity / change,log odds
+History + shrunk,C,previous_observed,Reporting history,log odds
+History + shrunk,C,shrink_avg,Transitions,log odds
+History + shrunk,C,shrink_peak,Transitions,log odds
+History + shrunk,C,target_F01,Target identity,log odds
+History + shrunk,C,target_F02,Target identity,log odds
+History + shrunk,C,target_F03,Target identity,log odds
+History + shrunk,C,target_F04,Target identity,log odds
+History + shrunk,C,target_F05,Target identity,log odds
+History + shrunk,C,target_F07,Target identity,log odds
+History + shrunk,C,target_F08,Target identity,log odds
+History + shrunk,C,target_F09,Target identity,log odds
+History + shrunk,C,target_F10,Target identity,log odds
+History + shrunk,C,target_F11,Target identity,log odds
+History + shrunk,C,target_F13,Target identity,log odds

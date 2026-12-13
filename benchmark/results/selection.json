@@ -1,0 +1,38 @@
+{
+  "backbone": "Random Forest",
+  "representatives": [
+    "Random Forest",
+    "Logistic",
+    "XGBoost"
+  ],
+  "models": [
+    "Historical frequency",
+    "First-order transition",
+    "Logistic",
+    "Random Forest",
+    "XGBoost",
+    "LightGBM",
+    "CatBoost",
+    "MLP",
+    "Probit",
+    "Classifier chain",
+    "SVM",
+    "Extra Trees",
+    "TabM",
+    "TabICLv2",
+    "FT-Transformer"
+  ],
+  "near_AP": [
+    "Random Forest"
+  ],
+  "near_Brier": [
+    "Random Forest"
+  ],
+  "near_stability": [
+    "Random Forest"
+  ],
+  "rule": "Macro AP within 0.002 of best, then Brier within 0.0005 of minimum, then weaker half AP within 0.002 of best, then lowest combined time",
+  "validation": "2010-2013",
+  "evaluation": "2017-2023",
+  "seed": 42
+}

@@ -1,0 +1,13 @@
+year,file,rows,source,fields
+2016,HAR_2016.csv,5271,https://services-eu1.arcgis.com/ZOdPfBS3aqqDYPUQ/arcgis/rest/services/Heritage_at_Risk_2016/FeatureServer/0,"List_Entry,HeritageCa,Risk_Metho"
+2017,HAR_2017.csv,5210,https://services-eu1.arcgis.com/ZOdPfBS3aqqDYPUQ/arcgis/rest/services/HeritageAtRiskRegister_2017/FeatureServer/0,"List_Entry,HeritageCa,Risk_Metho"
+2018,HAR_2018.csv,5122,https://services-eu1.arcgis.com/ZOdPfBS3aqqDYPUQ/arcgis/rest/services/Heritage_at_Risk_Register_2018/FeatureServer/0,"List_Entry,HeritageCa,Risk_Metho"
+2019,HAR_2019.csv,5049,https://services-eu1.arcgis.com/ZOdPfBS3aqqDYPUQ/arcgis/rest/services/Historic_England_Heritage_at_Risk_Register_2019/FeatureServer/0,"Assessment,ArticleA_1,Assessme_2"
+2020,HAR_2020.csv,5076,https://services-eu1.arcgis.com/ZOdPfBS3aqqDYPUQ/arcgis/rest/services/Historic_England_Heritage_at_Risk_Register_2020/FeatureServer/0,"Assessment,ArticleA_1,Assessme_2"
+2021,HAR_2021.csv,4966,https://services-eu1.arcgis.com/ZOdPfBS3aqqDYPUQ/arcgis/rest/services/HAR_2021_OTHR/FeatureServer/0,"List_Entry,HeritageCa,Risk_Metho"
+2022,HAR_2022.csv,4901,https://services-eu1.arcgis.com/ZOdPfBS3aqqDYPUQ/arcgis/rest/services/Historic_England_Heritage_at_Risk_Register_2022/FeatureServer/0,"List_Entry,HeritageCa,Risk_Metho"
+2023,HAR_2023.csv,4859,https://services-eu1.arcgis.com/ZOdPfBS3aqqDYPUQ/arcgis/rest/services/Historic_England_Heritage_at_Risk_Register_2023/FeatureServer/0,"List_Entry,HeritageCa,Risk_Metho"
+2024,HAR_2024.csv,4877,https://services-eu1.arcgis.com/ZOdPfBS3aqqDYPUQ/arcgis/rest/services/Historic_England_Heritage_at_Risk_Register_2024/FeatureServer/0,"List_Entry,HeritageCa,Risk_Metho"
+2025,HAR_2025.csv,4886,https://services-eu1.arcgis.com/ZOdPfBS3aqqDYPUQ/arcgis/rest/services/HAR_2025_OTHR_WGS84/FeatureServer/0,"List_Entry,HeritageCa,Risk_Metho"
+2026,HAR_2026.csv,4991,https://services-eu1.arcgis.com/ZOdPfBS3aqqDYPUQ/arcgis/rest/services/HAR_2026_OTHR_WGS84/FeatureServer/0,"List_Entry,HeritageCa,Risk_Metho"
+current,NHLE_scheduled.csv,20006,https://services-eu1.arcgis.com/ZOdPfBS3aqqDYPUQ/arcgis/rest/services/National_Heritage_List_for_England_NHLE_v02_VIEW/FeatureServer/6,"ListEntry,SchedDate"

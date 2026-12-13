@@ -1,0 +1,39 @@
+model,k,reviewed,hits,rare_hits,reports,reallocated
+Shared + shrinkage,1,575,32,0,32,NA
+Historical frequency,1,575,34,1,34,NA
+Random Forest,1,575,26,1,26,NA
+DTNP,1,575,31,0,31,NA
+FT-Transformer,1,575,30,0,30,NA
+Shared history,1,575,32,0,32,NA
+XGBoost,1,575,27,4,27,NA
+TabM,1,575,31,0,31,NA
+TabICLv2,1,575,27,0,27,NA
+Shared + shrinkage,2,1150,45,2,41,NA
+Historical frequency,2,1150,45,3,42,NA
+Random Forest,2,1150,49,8,45,NA
+DTNP,2,1150,42,3,41,NA
+FT-Transformer,2,1150,42,1,37,NA
+Shared history,2,1150,45,2,41,NA
+XGBoost,2,1150,43,7,40,NA
+TabM,2,1150,43,1,39,NA
+TabICLv2,2,1150,41,3,37,NA
+Shared + shrinkage,3,1725,61,10,52,NA
+One rare slot,3,1725,58,15,50,285
+Historical frequency,3,1725,61,10,52,NA
+Random Forest,3,1725,63,15,56,NA
+DTNP,3,1725,61,14,53,NA
+FT-Transformer,3,1725,60,9,51,NA
+Shared history,3,1725,61,10,52,NA
+XGBoost,3,1725,55,12,48,NA
+TabM,3,1725,52,2,44,NA
+TabICLv2,3,1725,53,7,44,NA
+Shared + shrinkage,5,2864,76,22,62,NA
+One rare slot,5,2864,76,22,62,2
+Historical frequency,5,2864,73,19,59,NA
+Random Forest,5,2864,80,27,65,NA
+DTNP,5,2864,76,24,62,NA
+FT-Transformer,5,2864,70,16,56,NA
+Shared history,5,2864,76,22,62,NA
+XGBoost,5,2864,75,23,64,NA
+TabM,5,2864,71,19,56,NA
+TabICLv2,5,2864,74,20,58,NA

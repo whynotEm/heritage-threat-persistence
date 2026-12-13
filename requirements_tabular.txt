@@ -1,0 +1,7 @@
+# Install after classical validation and the CPU build of PyTorch.
+torch==2.2.2
+tabm==0.0.3
+rtdl_num_embeddings==0.0.12
+rtdl_revisiting_models==0.0.2
+tabicl==2.2.1
+huggingface-hub==2.7.0
